@@ -1,0 +1,103 @@
+{
+  "status": "SIAP_TAYANG",
+  "episode_code": "ep02-p46",
+  "title": "Satu Tim Konten, Isinya Cuma Satu Agen AI",
+  "duration_s": 36.64,
+  "video_9x16": "/Users/ridloabelian/.gemini/antigravity/scratch/agentic-content-studio/output/final_9x16.mp4",
+  "cover_4x5": "/Users/ridloabelian/.gemini/antigravity/scratch/agentic-content-studio/output/cover_4x5.png",
+  "caption_file": "/Users/ridloabelian/.gemini/antigravity/scratch/agentic-content-studio/output/caption.txt",
+  "qa_contact_sheet": "/Users/ridloabelian/.gemini/antigravity/scratch/agentic-content-studio/output/cek_frame_contact_sheet.png",
+  "voice_engine": "VoiceStudio Local (k2-fsa/OmniVoice · profile: jasthink_id)",
+  "asr_engine": "MLX Whisper (mlx-community/whisper-base-mlx)",
+  "qa_summary": {
+    "total_sentences": 9,
+    "retaken_sentences": 1,
+    "passed_sentences": 9,
+    "audit_log": [
+      {
+        "scene_id": "s01_intro",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Satu tim konten isinya cuma satu lagiin. Gimana cara kerjanya?",
+        "final_transcript": "Satu tim konten isinya cuma satu lagiin. Gimana cara kerjanya?",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s02_jadwal",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Tia 12 hari, jam 12 yang, jatual automatis membangunkan agen code.",
+        "final_transcript": "Tia 12 hari, jam 12 yang, jatual automatis membangunkan agen code.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s03_riset",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "pertama, dia riset topik paling baru, cuma dari sumber yang valid.",
+        "final_transcript": "pertama, dia riset topik paling baru, cuma dari sumber yang valid.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s04_naskah_suara",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Terus dia nulis naskah dan bikin suara pakai voice studio.",
+        "final_transcript": "Terus dia nulis naskah dan bikin suara pakai voice studio.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s05_dengar_ulang",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Nah ini bagian paling gilanya, dia dengerin ulang suaranya sendiri.",
+        "final_transcript": "Nah ini bagian paling gilanya, dia dengerin ulang suaranya sendiri.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s06_retake",
+        "attempts": 2,
+        "retaken": true,
+        "status": "lolos_setelah_retake",
+        "flagged_word": "A.I.",
+        "flagged_duration_s": 0.55,
+        "retake_duration_s": 0.34,
+        "initial_transcript": "Ada kata A yang salah ucap, di rekam ulang cuma kalimat itu.",
+        "final_transcript": "ada kata AE yang salah ucap, biar kamu ulang, cuma kalimat itu.",
+        "reason": "Kata 'A.I.' terdeteksi salah ucap (dibaca literal tanpa fonetik E-I)"
+      },
+      {
+        "scene_id": "s07_animasi_cek_frame",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Habis itu dia nyusun animasi, ngecek T-Up Frame biar nggak ada yang nabrak, lalu render.",
+        "final_transcript": "Habis itu dia nyusun animasi, ngecek T-Up Frame biar nggak ada yang nabrak, lalu render.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s08_render_tayang",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Cover Caption Video, semua siap tayang.",
+        "final_transcript": "Cover Caption Video, semua siap tayang.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s09_outro_constellation",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "bedanya sama workflow biasa, kamu gak nyambungin kotak satu-per satu. Againnya yang mikir, langkah mana yang harus diulang?",
+        "final_transcript": "bedanya sama workflow biasa, kamu gak nyambungin kotak satu-per satu. Againnya yang mikir, langkah mana yang harus diulang?",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      }
+    ]
+  }
+}

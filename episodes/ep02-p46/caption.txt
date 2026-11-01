@@ -1,0 +1,6 @@
+satu tim konten, isinya cuma satu agen AI 🤖
+riset, naskah, suara (VoiceStudio lokal), animasi, cek frame, render, sampai siap tayang.
+
+jalan sendiri, termasuk dengerin ulang pakai Whisper & rekam ulang kalimat yang salah ucap.
+
+#aiagent #voicestudio #remotion #automation #agenticai #b2bplaybook

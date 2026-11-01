@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+episodes/*/snapshots/
+episodes/*/audio_segments/
+episodes/*/master_voice.wav
+episodes/*/master_audio.wav
+output/cron.log

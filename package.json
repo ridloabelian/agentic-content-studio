@@ -1,0 +1,14 @@
+{
+  "name": "agentic-content-studio",
+  "version": "1.0.0",
+  "description": "End-to-end autonomous AI content pipeline (Research -> Script -> Local VoiceStudio TTS -> Whisper QA & Per-Sentence Auto-Retake -> 9:16 Constellation Motion Graphics -> Anti-Nabrak Visual QA -> FFmpeg Render)",
+  "scripts": {
+    "pipeline": "python3 pipeline/orchestrator.py --topic playbook46 --episode ep02-p46",
+    "render": "node engine/render_video.js episodes/ep02-p46 output",
+    "cron": "python3 pipeline/orchestrator.py --print-cron"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.43.1"
+  },
+  "license": "MIT"
+}

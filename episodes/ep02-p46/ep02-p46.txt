@@ -1,0 +1,17 @@
+Satu tim konten, isinya cuma satu agen. Gimana cara kerjanya?
+
+Tiap 2 hari, jam 12 siang, jadwal otomatis membangunkan agen kode.
+
+Pertama, dia riset topik paling baru, cuma dari sumber yang valid.
+
+Terus dia nulis naskah, dan bikin suara pakai VoiceStudio.
+
+Nah, ini bagian paling gilanya. Dia dengerin ulang suaranya sendiri.
+
+Ada kata A.I. yang salah ucap? Dia rekam ulang, cuma kalimat itu.
+
+Habis itu dia nyusun animasi, ngecek tiap frame biar nggak ada yang nabrak, lalu render.
+
+Cover, caption, video, semua siap tayang.
+
+Bedanya sama workflow biasa? Kamu nggak nyambungin kotak satu per satu. Agennya yang mikir langkah mana yang harus diulang.

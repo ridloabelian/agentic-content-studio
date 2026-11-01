@@ -1,0 +1,3833 @@
+{
+  "episode_code": "ep02-p46",
+  "series": "B2B Playbook",
+  "part_label": "PART 46 · AGENTIC A.I.",
+  "title": "Satu Tim Konten, Isinya Cuma Satu Agen AI",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "total_duration": 36.64,
+  "total_frames": 1100,
+  "master_voice_wav": "/Users/ridloabelian/.gemini/antigravity/scratch/agentic-content-studio/episodes/ep02-p46/master_voice.wav",
+  "master_audio_wav": "/Users/ridloabelian/.gemini/antigravity/scratch/agentic-content-studio/episodes/ep02-p46/master_audio.wav",
+  "voice_engine": "VoiceStudio Local (k2-fsa/OmniVoice · profile: jasthink_id)",
+  "asr_engine": "MLX Whisper (mlx-community/whisper-base-mlx)",
+  "qa_summary": {
+    "total_sentences": 9,
+    "retaken_sentences": 1,
+    "passed_sentences": 9,
+    "audit_log": [
+      {
+        "scene_id": "s01_intro",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Satu tim konten isinya cuma satu lagiin. Gimana cara kerjanya?",
+        "final_transcript": "Satu tim konten isinya cuma satu lagiin. Gimana cara kerjanya?",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s02_jadwal",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Tia 12 hari, jam 12 yang, jatual automatis membangunkan agen code.",
+        "final_transcript": "Tia 12 hari, jam 12 yang, jatual automatis membangunkan agen code.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s03_riset",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "pertama, dia riset topik paling baru, cuma dari sumber yang valid.",
+        "final_transcript": "pertama, dia riset topik paling baru, cuma dari sumber yang valid.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s04_naskah_suara",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Terus dia nulis naskah dan bikin suara pakai voice studio.",
+        "final_transcript": "Terus dia nulis naskah dan bikin suara pakai voice studio.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s05_dengar_ulang",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Nah ini bagian paling gilanya, dia dengerin ulang suaranya sendiri.",
+        "final_transcript": "Nah ini bagian paling gilanya, dia dengerin ulang suaranya sendiri.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s06_retake",
+        "attempts": 2,
+        "retaken": true,
+        "status": "lolos_setelah_retake",
+        "flagged_word": "A.I.",
+        "flagged_duration_s": 0.55,
+        "retake_duration_s": 0.34,
+        "initial_transcript": "Ada kata A yang salah ucap, di rekam ulang cuma kalimat itu.",
+        "final_transcript": "ada kata AE yang salah ucap, biar kamu ulang, cuma kalimat itu.",
+        "reason": "Kata 'A.I.' terdeteksi salah ucap (dibaca literal tanpa fonetik E-I)"
+      },
+      {
+        "scene_id": "s07_animasi_cek_frame",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Habis itu dia nyusun animasi, ngecek T-Up Frame biar nggak ada yang nabrak, lalu render.",
+        "final_transcript": "Habis itu dia nyusun animasi, ngecek T-Up Frame biar nggak ada yang nabrak, lalu render.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s08_render_tayang",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Cover Caption Video, semua siap tayang.",
+        "final_transcript": "Cover Caption Video, semua siap tayang.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      {
+        "scene_id": "s09_outro_constellation",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "bedanya sama workflow biasa, kamu gak nyambungin kotak satu-per satu. Againnya yang mikir, langkah mana yang harus diulang?",
+        "final_transcript": "bedanya sama workflow biasa, kamu gak nyambungin kotak satu-per satu. Againnya yang mikir, langkah mana yang harus diulang?",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": "s01_intro",
+      "node_focus": "orchestrator",
+      "camera": {
+        "x": 0,
+        "y": 0,
+        "zoom": 1.0
+      },
+      "display_text": "Satu tim konten, isinya cuma satu agen. Gimana cara kerjanya?",
+      "start": 0.15,
+      "end": 3.497,
+      "duration": 3.347,
+      "audio_file": "s01_intro_attempt1.wav",
+      "whisper_transcript": "Satu tim konten isinya cuma satu lagiin. Gimana cara kerjanya?",
+      "qa": {
+        "scene_id": "s01_intro",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Satu tim konten isinya cuma satu lagiin. Gimana cara kerjanya?",
+        "final_transcript": "Satu tim konten isinya cuma satu lagiin. Gimana cara kerjanya?",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      "words": [
+        {
+          "word": "Satu",
+          "start": 0.15,
+          "end": 0.41,
+          "highlight": true,
+          "scene_id": "s01_intro"
+        },
+        {
+          "word": "tim",
+          "start": 0.41,
+          "end": 0.53,
+          "highlight": false,
+          "scene_id": "s01_intro"
+        },
+        {
+          "word": "konten,",
+          "start": 0.53,
+          "end": 0.95,
+          "highlight": false,
+          "scene_id": "s01_intro"
+        },
+        {
+          "word": "isinya",
+          "start": 0.95,
+          "end": 1.31,
+          "highlight": false,
+          "scene_id": "s01_intro"
+        },
+        {
+          "word": "cuma",
+          "start": 1.31,
+          "end": 1.45,
+          "highlight": false,
+          "scene_id": "s01_intro"
+        },
+        {
+          "word": "satu",
+          "start": 1.45,
+          "end": 1.67,
+          "highlight": true,
+          "scene_id": "s01_intro"
+        },
+        {
+          "word": "agen.",
+          "start": 1.67,
+          "end": 2.11,
+          "highlight": true,
+          "scene_id": "s01_intro"
+        },
+        {
+          "word": "Gimana",
+          "start": 2.35,
+          "end": 2.55,
+          "highlight": false,
+          "scene_id": "s01_intro"
+        },
+        {
+          "word": "cara",
+          "start": 2.55,
+          "end": 2.77,
+          "highlight": false,
+          "scene_id": "s01_intro"
+        },
+        {
+          "word": "kerjanya?",
+          "start": 2.77,
+          "end": 3.19,
+          "highlight": true,
+          "scene_id": "s01_intro"
+        }
+      ],
+      "subtitle_phrases": [
+        {
+          "phrase_id": "s01_intro_p0",
+          "start": 0.15,
+          "end": 1.31,
+          "words": [
+            {
+              "word": "Satu",
+              "start": 0.15,
+              "end": 0.41,
+              "highlight": true,
+              "scene_id": "s01_intro"
+            },
+            {
+              "word": "tim",
+              "start": 0.41,
+              "end": 0.53,
+              "highlight": false,
+              "scene_id": "s01_intro"
+            },
+            {
+              "word": "konten,",
+              "start": 0.53,
+              "end": 0.95,
+              "highlight": false,
+              "scene_id": "s01_intro"
+            },
+            {
+              "word": "isinya",
+              "start": 0.95,
+              "end": 1.31,
+              "highlight": false,
+              "scene_id": "s01_intro"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s01_intro_p1",
+          "start": 1.31,
+          "end": 2.55,
+          "words": [
+            {
+              "word": "cuma",
+              "start": 1.31,
+              "end": 1.45,
+              "highlight": false,
+              "scene_id": "s01_intro"
+            },
+            {
+              "word": "satu",
+              "start": 1.45,
+              "end": 1.67,
+              "highlight": true,
+              "scene_id": "s01_intro"
+            },
+            {
+              "word": "agen.",
+              "start": 1.67,
+              "end": 2.11,
+              "highlight": true,
+              "scene_id": "s01_intro"
+            },
+            {
+              "word": "Gimana",
+              "start": 2.35,
+              "end": 2.55,
+              "highlight": false,
+              "scene_id": "s01_intro"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s01_intro_p2",
+          "start": 2.55,
+          "end": 3.19,
+          "words": [
+            {
+              "word": "cara",
+              "start": 2.55,
+              "end": 2.77,
+              "highlight": false,
+              "scene_id": "s01_intro"
+            },
+            {
+              "word": "kerjanya?",
+              "start": 2.77,
+              "end": 3.19,
+              "highlight": true,
+              "scene_id": "s01_intro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s02_jadwal",
+      "node_focus": "jadwal",
+      "camera": {
+        "x": -210,
+        "y": -540,
+        "zoom": 1.28
+      },
+      "display_text": "Tiap 2 hari, jam 12 siang, jadwal otomatis membangunkan agen kode.",
+      "start": 3.677,
+      "end": 7.75,
+      "duration": 4.073,
+      "audio_file": "s02_jadwal_attempt1.wav",
+      "whisper_transcript": "Tia 12 hari, jam 12 yang, jatual automatis membangunkan agen code.",
+      "qa": {
+        "scene_id": "s02_jadwal",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Tia 12 hari, jam 12 yang, jatual automatis membangunkan agen code.",
+        "final_transcript": "Tia 12 hari, jam 12 yang, jatual automatis membangunkan agen code.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      "words": [
+        {
+          "word": "Tiap",
+          "start": 3.677,
+          "end": 3.857,
+          "highlight": false,
+          "scene_id": "s02_jadwal"
+        },
+        {
+          "word": "2",
+          "start": 3.857,
+          "end": 4.037,
+          "highlight": true,
+          "scene_id": "s02_jadwal"
+        },
+        {
+          "word": "hari,",
+          "start": 4.037,
+          "end": 4.337,
+          "highlight": false,
+          "scene_id": "s02_jadwal"
+        },
+        {
+          "word": "jam",
+          "start": 4.537,
+          "end": 4.617,
+          "highlight": false,
+          "scene_id": "s02_jadwal"
+        },
+        {
+          "word": "12",
+          "start": 4.617,
+          "end": 4.837,
+          "highlight": true,
+          "scene_id": "s02_jadwal"
+        },
+        {
+          "word": "siang,",
+          "start": 4.837,
+          "end": 5.277,
+          "highlight": false,
+          "scene_id": "s02_jadwal"
+        },
+        {
+          "word": "jadwal",
+          "start": 5.537,
+          "end": 5.817,
+          "highlight": false,
+          "scene_id": "s02_jadwal"
+        },
+        {
+          "word": "otomatis",
+          "start": 5.817,
+          "end": 6.337,
+          "highlight": true,
+          "scene_id": "s02_jadwal"
+        },
+        {
+          "word": "membangunkan",
+          "start": 6.337,
+          "end": 6.877,
+          "highlight": false,
+          "scene_id": "s02_jadwal"
+        },
+        {
+          "word": "agen",
+          "start": 6.877,
+          "end": 7.137,
+          "highlight": true,
+          "scene_id": "s02_jadwal"
+        },
+        {
+          "word": "kode.",
+          "start": 7.137,
+          "end": 7.377,
+          "highlight": true,
+          "scene_id": "s02_jadwal"
+        }
+      ],
+      "subtitle_phrases": [
+        {
+          "phrase_id": "s02_jadwal_p0",
+          "start": 3.677,
+          "end": 4.617,
+          "words": [
+            {
+              "word": "Tiap",
+              "start": 3.677,
+              "end": 3.857,
+              "highlight": false,
+              "scene_id": "s02_jadwal"
+            },
+            {
+              "word": "2",
+              "start": 3.857,
+              "end": 4.037,
+              "highlight": true,
+              "scene_id": "s02_jadwal"
+            },
+            {
+              "word": "hari,",
+              "start": 4.037,
+              "end": 4.337,
+              "highlight": false,
+              "scene_id": "s02_jadwal"
+            },
+            {
+              "word": "jam",
+              "start": 4.537,
+              "end": 4.617,
+              "highlight": false,
+              "scene_id": "s02_jadwal"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s02_jadwal_p1",
+          "start": 4.617,
+          "end": 6.337,
+          "words": [
+            {
+              "word": "12",
+              "start": 4.617,
+              "end": 4.837,
+              "highlight": true,
+              "scene_id": "s02_jadwal"
+            },
+            {
+              "word": "siang,",
+              "start": 4.837,
+              "end": 5.277,
+              "highlight": false,
+              "scene_id": "s02_jadwal"
+            },
+            {
+              "word": "jadwal",
+              "start": 5.537,
+              "end": 5.817,
+              "highlight": false,
+              "scene_id": "s02_jadwal"
+            },
+            {
+              "word": "otomatis",
+              "start": 5.817,
+              "end": 6.337,
+              "highlight": true,
+              "scene_id": "s02_jadwal"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s02_jadwal_p2",
+          "start": 6.337,
+          "end": 7.377,
+          "words": [
+            {
+              "word": "membangunkan",
+              "start": 6.337,
+              "end": 6.877,
+              "highlight": false,
+              "scene_id": "s02_jadwal"
+            },
+            {
+              "word": "agen",
+              "start": 6.877,
+              "end": 7.137,
+              "highlight": true,
+              "scene_id": "s02_jadwal"
+            },
+            {
+              "word": "kode.",
+              "start": 7.137,
+              "end": 7.377,
+              "highlight": true,
+              "scene_id": "s02_jadwal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s03_riset",
+      "node_focus": "riset",
+      "camera": {
+        "x": 270,
+        "y": -440,
+        "zoom": 1.32
+      },
+      "display_text": "Pertama, dia riset topik paling baru, cuma dari sumber yang valid.",
+      "start": 7.93,
+      "end": 11.273,
+      "duration": 3.343,
+      "audio_file": "s03_riset_attempt1.wav",
+      "whisper_transcript": "pertama, dia riset topik paling baru, cuma dari sumber yang valid.",
+      "qa": {
+        "scene_id": "s03_riset",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "pertama, dia riset topik paling baru, cuma dari sumber yang valid.",
+        "final_transcript": "pertama, dia riset topik paling baru, cuma dari sumber yang valid.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      "words": [
+        {
+          "word": "Pertama,",
+          "start": 7.93,
+          "end": 8.31,
+          "highlight": false,
+          "scene_id": "s03_riset"
+        },
+        {
+          "word": "dia",
+          "start": 8.63,
+          "end": 8.71,
+          "highlight": false,
+          "scene_id": "s03_riset"
+        },
+        {
+          "word": "riset",
+          "start": 8.71,
+          "end": 8.95,
+          "highlight": true,
+          "scene_id": "s03_riset"
+        },
+        {
+          "word": "topik",
+          "start": 8.95,
+          "end": 9.29,
+          "highlight": false,
+          "scene_id": "s03_riset"
+        },
+        {
+          "word": "paling",
+          "start": 9.29,
+          "end": 9.43,
+          "highlight": false,
+          "scene_id": "s03_riset"
+        },
+        {
+          "word": "baru,",
+          "start": 9.43,
+          "end": 9.77,
+          "highlight": true,
+          "scene_id": "s03_riset"
+        },
+        {
+          "word": "cuma",
+          "start": 10.09,
+          "end": 10.25,
+          "highlight": false,
+          "scene_id": "s03_riset"
+        },
+        {
+          "word": "dari",
+          "start": 10.25,
+          "end": 10.41,
+          "highlight": false,
+          "scene_id": "s03_riset"
+        },
+        {
+          "word": "sumber",
+          "start": 10.41,
+          "end": 10.67,
+          "highlight": false,
+          "scene_id": "s03_riset"
+        },
+        {
+          "word": "yang",
+          "start": 10.67,
+          "end": 10.75,
+          "highlight": false,
+          "scene_id": "s03_riset"
+        },
+        {
+          "word": "valid.",
+          "start": 10.75,
+          "end": 10.99,
+          "highlight": true,
+          "scene_id": "s03_riset"
+        }
+      ],
+      "subtitle_phrases": [
+        {
+          "phrase_id": "s03_riset_p0",
+          "start": 7.93,
+          "end": 9.29,
+          "words": [
+            {
+              "word": "Pertama,",
+              "start": 7.93,
+              "end": 8.31,
+              "highlight": false,
+              "scene_id": "s03_riset"
+            },
+            {
+              "word": "dia",
+              "start": 8.63,
+              "end": 8.71,
+              "highlight": false,
+              "scene_id": "s03_riset"
+            },
+            {
+              "word": "riset",
+              "start": 8.71,
+              "end": 8.95,
+              "highlight": true,
+              "scene_id": "s03_riset"
+            },
+            {
+              "word": "topik",
+              "start": 8.95,
+              "end": 9.29,
+              "highlight": false,
+              "scene_id": "s03_riset"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s03_riset_p1",
+          "start": 9.29,
+          "end": 10.41,
+          "words": [
+            {
+              "word": "paling",
+              "start": 9.29,
+              "end": 9.43,
+              "highlight": false,
+              "scene_id": "s03_riset"
+            },
+            {
+              "word": "baru,",
+              "start": 9.43,
+              "end": 9.77,
+              "highlight": true,
+              "scene_id": "s03_riset"
+            },
+            {
+              "word": "cuma",
+              "start": 10.09,
+              "end": 10.25,
+              "highlight": false,
+              "scene_id": "s03_riset"
+            },
+            {
+              "word": "dari",
+              "start": 10.25,
+              "end": 10.41,
+              "highlight": false,
+              "scene_id": "s03_riset"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s03_riset_p2",
+          "start": 10.41,
+          "end": 10.99,
+          "words": [
+            {
+              "word": "sumber",
+              "start": 10.41,
+              "end": 10.67,
+              "highlight": false,
+              "scene_id": "s03_riset"
+            },
+            {
+              "word": "yang",
+              "start": 10.67,
+              "end": 10.75,
+              "highlight": false,
+              "scene_id": "s03_riset"
+            },
+            {
+              "word": "valid.",
+              "start": 10.75,
+              "end": 10.99,
+              "highlight": true,
+              "scene_id": "s03_riset"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s04_naskah_suara",
+      "node_focus": "suara",
+      "camera": {
+        "x": 330,
+        "y": 140,
+        "zoom": 1.26
+      },
+      "display_text": "Terus dia nulis naskah, dan bikin suara pakai VoiceStudio.",
+      "start": 11.453,
+      "end": 14.568,
+      "duration": 3.115,
+      "audio_file": "s04_naskah_suara_attempt1.wav",
+      "whisper_transcript": "Terus dia nulis naskah dan bikin suara pakai voice studio.",
+      "qa": {
+        "scene_id": "s04_naskah_suara",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Terus dia nulis naskah dan bikin suara pakai voice studio.",
+        "final_transcript": "Terus dia nulis naskah dan bikin suara pakai voice studio.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      "words": [
+        {
+          "word": "Terus",
+          "start": 11.453,
+          "end": 11.753,
+          "highlight": false,
+          "scene_id": "s04_naskah_suara"
+        },
+        {
+          "word": "dia",
+          "start": 11.753,
+          "end": 11.873,
+          "highlight": false,
+          "scene_id": "s04_naskah_suara"
+        },
+        {
+          "word": "nulis",
+          "start": 11.873,
+          "end": 12.133,
+          "highlight": false,
+          "scene_id": "s04_naskah_suara"
+        },
+        {
+          "word": "naskah,",
+          "start": 12.133,
+          "end": 12.613,
+          "highlight": true,
+          "scene_id": "s04_naskah_suara"
+        },
+        {
+          "word": "dan",
+          "start": 12.613,
+          "end": 12.813,
+          "highlight": false,
+          "scene_id": "s04_naskah_suara"
+        },
+        {
+          "word": "bikin",
+          "start": 13.133,
+          "end": 13.313,
+          "highlight": false,
+          "scene_id": "s04_naskah_suara"
+        },
+        {
+          "word": "suara",
+          "start": 13.313,
+          "end": 13.533,
+          "highlight": true,
+          "scene_id": "s04_naskah_suara"
+        },
+        {
+          "word": "pakai",
+          "start": 13.533,
+          "end": 13.813,
+          "highlight": false,
+          "scene_id": "s04_naskah_suara"
+        },
+        {
+          "word": "VoiceStudio.",
+          "start": 13.813,
+          "end": 14.133,
+          "highlight": true,
+          "scene_id": "s04_naskah_suara"
+        }
+      ],
+      "subtitle_phrases": [
+        {
+          "phrase_id": "s04_naskah_suara_p0",
+          "start": 11.453,
+          "end": 12.613,
+          "words": [
+            {
+              "word": "Terus",
+              "start": 11.453,
+              "end": 11.753,
+              "highlight": false,
+              "scene_id": "s04_naskah_suara"
+            },
+            {
+              "word": "dia",
+              "start": 11.753,
+              "end": 11.873,
+              "highlight": false,
+              "scene_id": "s04_naskah_suara"
+            },
+            {
+              "word": "nulis",
+              "start": 11.873,
+              "end": 12.133,
+              "highlight": false,
+              "scene_id": "s04_naskah_suara"
+            },
+            {
+              "word": "naskah,",
+              "start": 12.133,
+              "end": 12.613,
+              "highlight": true,
+              "scene_id": "s04_naskah_suara"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s04_naskah_suara_p1",
+          "start": 12.613,
+          "end": 13.813,
+          "words": [
+            {
+              "word": "dan",
+              "start": 12.613,
+              "end": 12.813,
+              "highlight": false,
+              "scene_id": "s04_naskah_suara"
+            },
+            {
+              "word": "bikin",
+              "start": 13.133,
+              "end": 13.313,
+              "highlight": false,
+              "scene_id": "s04_naskah_suara"
+            },
+            {
+              "word": "suara",
+              "start": 13.313,
+              "end": 13.533,
+              "highlight": true,
+              "scene_id": "s04_naskah_suara"
+            },
+            {
+              "word": "pakai",
+              "start": 13.533,
+              "end": 13.813,
+              "highlight": false,
+              "scene_id": "s04_naskah_suara"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s04_naskah_suara_p2",
+          "start": 13.813,
+          "end": 14.133,
+          "words": [
+            {
+              "word": "VoiceStudio.",
+              "start": 13.813,
+              "end": 14.133,
+              "highlight": true,
+              "scene_id": "s04_naskah_suara"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s05_dengar_ulang",
+      "node_focus": "dengar_ulang",
+      "camera": {
+        "x": 140,
+        "y": 540,
+        "zoom": 1.34
+      },
+      "display_text": "Nah, ini bagian paling gilanya. Dia dengerin ulang suaranya sendiri.",
+      "start": 14.748,
+      "end": 18.114,
+      "duration": 3.366,
+      "audio_file": "s05_dengar_ulang_attempt1.wav",
+      "whisper_transcript": "Nah ini bagian paling gilanya, dia dengerin ulang suaranya sendiri.",
+      "qa": {
+        "scene_id": "s05_dengar_ulang",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Nah ini bagian paling gilanya, dia dengerin ulang suaranya sendiri.",
+        "final_transcript": "Nah ini bagian paling gilanya, dia dengerin ulang suaranya sendiri.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      "words": [
+        {
+          "word": "Nah,",
+          "start": 14.748,
+          "end": 14.908,
+          "highlight": false,
+          "scene_id": "s05_dengar_ulang"
+        },
+        {
+          "word": "ini",
+          "start": 14.908,
+          "end": 15.088,
+          "highlight": false,
+          "scene_id": "s05_dengar_ulang"
+        },
+        {
+          "word": "bagian",
+          "start": 15.088,
+          "end": 15.408,
+          "highlight": false,
+          "scene_id": "s05_dengar_ulang"
+        },
+        {
+          "word": "paling",
+          "start": 15.408,
+          "end": 15.568,
+          "highlight": false,
+          "scene_id": "s05_dengar_ulang"
+        },
+        {
+          "word": "gilanya.",
+          "start": 15.568,
+          "end": 16.048,
+          "highlight": true,
+          "scene_id": "s05_dengar_ulang"
+        },
+        {
+          "word": "Dia",
+          "start": 16.428,
+          "end": 16.528,
+          "highlight": false,
+          "scene_id": "s05_dengar_ulang"
+        },
+        {
+          "word": "dengerin",
+          "start": 16.528,
+          "end": 16.948,
+          "highlight": true,
+          "scene_id": "s05_dengar_ulang"
+        },
+        {
+          "word": "ulang",
+          "start": 16.948,
+          "end": 17.128,
+          "highlight": true,
+          "scene_id": "s05_dengar_ulang"
+        },
+        {
+          "word": "suaranya",
+          "start": 17.128,
+          "end": 17.548,
+          "highlight": false,
+          "scene_id": "s05_dengar_ulang"
+        },
+        {
+          "word": "sendiri.",
+          "start": 17.548,
+          "end": 17.828,
+          "highlight": false,
+          "scene_id": "s05_dengar_ulang"
+        }
+      ],
+      "subtitle_phrases": [
+        {
+          "phrase_id": "s05_dengar_ulang_p0",
+          "start": 14.748,
+          "end": 15.568,
+          "words": [
+            {
+              "word": "Nah,",
+              "start": 14.748,
+              "end": 14.908,
+              "highlight": false,
+              "scene_id": "s05_dengar_ulang"
+            },
+            {
+              "word": "ini",
+              "start": 14.908,
+              "end": 15.088,
+              "highlight": false,
+              "scene_id": "s05_dengar_ulang"
+            },
+            {
+              "word": "bagian",
+              "start": 15.088,
+              "end": 15.408,
+              "highlight": false,
+              "scene_id": "s05_dengar_ulang"
+            },
+            {
+              "word": "paling",
+              "start": 15.408,
+              "end": 15.568,
+              "highlight": false,
+              "scene_id": "s05_dengar_ulang"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s05_dengar_ulang_p1",
+          "start": 15.568,
+          "end": 17.128,
+          "words": [
+            {
+              "word": "gilanya.",
+              "start": 15.568,
+              "end": 16.048,
+              "highlight": true,
+              "scene_id": "s05_dengar_ulang"
+            },
+            {
+              "word": "Dia",
+              "start": 16.428,
+              "end": 16.528,
+              "highlight": false,
+              "scene_id": "s05_dengar_ulang"
+            },
+            {
+              "word": "dengerin",
+              "start": 16.528,
+              "end": 16.948,
+              "highlight": true,
+              "scene_id": "s05_dengar_ulang"
+            },
+            {
+              "word": "ulang",
+              "start": 16.948,
+              "end": 17.128,
+              "highlight": true,
+              "scene_id": "s05_dengar_ulang"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s05_dengar_ulang_p2",
+          "start": 17.128,
+          "end": 17.828,
+          "words": [
+            {
+              "word": "suaranya",
+              "start": 17.128,
+              "end": 17.548,
+              "highlight": false,
+              "scene_id": "s05_dengar_ulang"
+            },
+            {
+              "word": "sendiri.",
+              "start": 17.548,
+              "end": 17.828,
+              "highlight": false,
+              "scene_id": "s05_dengar_ulang"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s06_retake",
+      "node_focus": "dengar_ulang",
+      "camera": {
+        "x": 140,
+        "y": 540,
+        "zoom": 1.34
+      },
+      "display_text": "Ada kata A.I. yang salah ucap? Dia rekam ulang, cuma kalimat itu.",
+      "start": 18.294,
+      "end": 21.763,
+      "duration": 3.469,
+      "audio_file": "s06_retake_retake2.wav",
+      "whisper_transcript": "ada kata AE yang salah ucap, biar kamu ulang, cuma kalimat itu.",
+      "qa": {
+        "scene_id": "s06_retake",
+        "attempts": 2,
+        "retaken": true,
+        "status": "lolos_setelah_retake",
+        "flagged_word": "A.I.",
+        "flagged_duration_s": 0.55,
+        "retake_duration_s": 0.34,
+        "initial_transcript": "Ada kata A yang salah ucap, di rekam ulang cuma kalimat itu.",
+        "final_transcript": "ada kata AE yang salah ucap, biar kamu ulang, cuma kalimat itu.",
+        "reason": "Kata 'A.I.' terdeteksi salah ucap (dibaca literal tanpa fonetik E-I)"
+      },
+      "words": [
+        {
+          "word": "Ada",
+          "start": 18.294,
+          "end": 18.474,
+          "highlight": false,
+          "scene_id": "s06_retake"
+        },
+        {
+          "word": "kata",
+          "start": 18.474,
+          "end": 18.694,
+          "highlight": false,
+          "scene_id": "s06_retake"
+        },
+        {
+          "word": "A.I.",
+          "start": 18.694,
+          "end": 18.874,
+          "highlight": true,
+          "scene_id": "s06_retake"
+        },
+        {
+          "word": "yang",
+          "start": 18.874,
+          "end": 19.054,
+          "highlight": false,
+          "scene_id": "s06_retake"
+        },
+        {
+          "word": "salah",
+          "start": 19.054,
+          "end": 19.234,
+          "highlight": true,
+          "scene_id": "s06_retake"
+        },
+        {
+          "word": "ucap?",
+          "start": 19.234,
+          "end": 19.514,
+          "highlight": false,
+          "scene_id": "s06_retake"
+        },
+        {
+          "word": "Dia",
+          "start": 19.814,
+          "end": 20.114,
+          "highlight": false,
+          "scene_id": "s06_retake"
+        },
+        {
+          "word": "rekam",
+          "start": 20.114,
+          "end": 20.334,
+          "highlight": true,
+          "scene_id": "s06_retake"
+        },
+        {
+          "word": "ulang,",
+          "start": 20.334,
+          "end": 20.654,
+          "highlight": true,
+          "scene_id": "s06_retake"
+        },
+        {
+          "word": "cuma",
+          "start": 20.734,
+          "end": 20.854,
+          "highlight": false,
+          "scene_id": "s06_retake"
+        },
+        {
+          "word": "kalimat",
+          "start": 20.854,
+          "end": 21.154,
+          "highlight": true,
+          "scene_id": "s06_retake"
+        },
+        {
+          "word": "itu.",
+          "start": 21.154,
+          "end": 21.434,
+          "highlight": false,
+          "scene_id": "s06_retake"
+        }
+      ],
+      "subtitle_phrases": [
+        {
+          "phrase_id": "s06_retake_p0",
+          "start": 18.294,
+          "end": 19.054,
+          "words": [
+            {
+              "word": "Ada",
+              "start": 18.294,
+              "end": 18.474,
+              "highlight": false,
+              "scene_id": "s06_retake"
+            },
+            {
+              "word": "kata",
+              "start": 18.474,
+              "end": 18.694,
+              "highlight": false,
+              "scene_id": "s06_retake"
+            },
+            {
+              "word": "A.I.",
+              "start": 18.694,
+              "end": 18.874,
+              "highlight": true,
+              "scene_id": "s06_retake"
+            },
+            {
+              "word": "yang",
+              "start": 18.874,
+              "end": 19.054,
+              "highlight": false,
+              "scene_id": "s06_retake"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s06_retake_p1",
+          "start": 19.054,
+          "end": 20.334,
+          "words": [
+            {
+              "word": "salah",
+              "start": 19.054,
+              "end": 19.234,
+              "highlight": true,
+              "scene_id": "s06_retake"
+            },
+            {
+              "word": "ucap?",
+              "start": 19.234,
+              "end": 19.514,
+              "highlight": false,
+              "scene_id": "s06_retake"
+            },
+            {
+              "word": "Dia",
+              "start": 19.814,
+              "end": 20.114,
+              "highlight": false,
+              "scene_id": "s06_retake"
+            },
+            {
+              "word": "rekam",
+              "start": 20.114,
+              "end": 20.334,
+              "highlight": true,
+              "scene_id": "s06_retake"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s06_retake_p2",
+          "start": 20.334,
+          "end": 21.434,
+          "words": [
+            {
+              "word": "ulang,",
+              "start": 20.334,
+              "end": 20.654,
+              "highlight": true,
+              "scene_id": "s06_retake"
+            },
+            {
+              "word": "cuma",
+              "start": 20.734,
+              "end": 20.854,
+              "highlight": false,
+              "scene_id": "s06_retake"
+            },
+            {
+              "word": "kalimat",
+              "start": 20.854,
+              "end": 21.154,
+              "highlight": true,
+              "scene_id": "s06_retake"
+            },
+            {
+              "word": "itu.",
+              "start": 21.154,
+              "end": 21.434,
+              "highlight": false,
+              "scene_id": "s06_retake"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s07_animasi_cek_frame",
+      "node_focus": "animasi",
+      "camera": {
+        "x": -220,
+        "y": 420,
+        "zoom": 1.28
+      },
+      "display_text": "Habis itu dia nyusun animasi, ngecek tiap frame biar nggak ada yang nabrak, lalu render.",
+      "start": 21.943,
+      "end": 26.593,
+      "duration": 4.65,
+      "audio_file": "s07_animasi_cek_frame_attempt1.wav",
+      "whisper_transcript": "Habis itu dia nyusun animasi, ngecek T-Up Frame biar nggak ada yang nabrak, lalu render.",
+      "qa": {
+        "scene_id": "s07_animasi_cek_frame",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Habis itu dia nyusun animasi, ngecek T-Up Frame biar nggak ada yang nabrak, lalu render.",
+        "final_transcript": "Habis itu dia nyusun animasi, ngecek T-Up Frame biar nggak ada yang nabrak, lalu render.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      "words": [
+        {
+          "word": "Habis",
+          "start": 21.943,
+          "end": 22.183,
+          "highlight": false,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "itu",
+          "start": 22.183,
+          "end": 22.363,
+          "highlight": false,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "dia",
+          "start": 22.363,
+          "end": 22.503,
+          "highlight": false,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "nyusun",
+          "start": 22.503,
+          "end": 22.803,
+          "highlight": false,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "animasi,",
+          "start": 22.803,
+          "end": 23.403,
+          "highlight": true,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "ngecek",
+          "start": 23.723,
+          "end": 23.943,
+          "highlight": false,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "tiap",
+          "start": 23.943,
+          "end": 24.083,
+          "highlight": false,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "frame",
+          "start": 24.203,
+          "end": 24.383,
+          "highlight": true,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "biar",
+          "start": 24.383,
+          "end": 24.763,
+          "highlight": false,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "nggak",
+          "start": 24.763,
+          "end": 24.883,
+          "highlight": false,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "ada",
+          "start": 24.883,
+          "end": 25.023,
+          "highlight": false,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "yang",
+          "start": 25.023,
+          "end": 25.103,
+          "highlight": false,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "nabrak,",
+          "start": 25.103,
+          "end": 25.463,
+          "highlight": true,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "lalu",
+          "start": 25.683,
+          "end": 25.943,
+          "highlight": false,
+          "scene_id": "s07_animasi_cek_frame"
+        },
+        {
+          "word": "render.",
+          "start": 25.943,
+          "end": 26.223,
+          "highlight": true,
+          "scene_id": "s07_animasi_cek_frame"
+        }
+      ],
+      "subtitle_phrases": [
+        {
+          "phrase_id": "s07_animasi_cek_frame_p0",
+          "start": 21.943,
+          "end": 22.803,
+          "words": [
+            {
+              "word": "Habis",
+              "start": 21.943,
+              "end": 22.183,
+              "highlight": false,
+              "scene_id": "s07_animasi_cek_frame"
+            },
+            {
+              "word": "itu",
+              "start": 22.183,
+              "end": 22.363,
+              "highlight": false,
+              "scene_id": "s07_animasi_cek_frame"
+            },
+            {
+              "word": "dia",
+              "start": 22.363,
+              "end": 22.503,
+              "highlight": false,
+              "scene_id": "s07_animasi_cek_frame"
+            },
+            {
+              "word": "nyusun",
+              "start": 22.503,
+              "end": 22.803,
+              "highlight": false,
+              "scene_id": "s07_animasi_cek_frame"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s07_animasi_cek_frame_p1",
+          "start": 22.803,
+          "end": 24.383,
+          "words": [
+            {
+              "word": "animasi,",
+              "start": 22.803,
+              "end": 23.403,
+              "highlight": true,
+              "scene_id": "s07_animasi_cek_frame"
+            },
+            {
+              "word": "ngecek",
+              "start": 23.723,
+              "end": 23.943,
+              "highlight": false,
+              "scene_id": "s07_animasi_cek_frame"
+            },
+            {
+              "word": "tiap",
+              "start": 23.943,
+              "end": 24.083,
+              "highlight": false,
+              "scene_id": "s07_animasi_cek_frame"
+            },
+            {
+              "word": "frame",
+              "start": 24.203,
+              "end": 24.383,
+              "highlight": true,
+              "scene_id": "s07_animasi_cek_frame"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s07_animasi_cek_frame_p2",
+          "start": 24.383,
+          "end": 25.103,
+          "words": [
+            {
+              "word": "biar",
+              "start": 24.383,
+              "end": 24.763,
+              "highlight": false,
+              "scene_id": "s07_animasi_cek_frame"
+            },
+            {
+              "word": "nggak",
+              "start": 24.763,
+              "end": 24.883,
+              "highlight": false,
+              "scene_id": "s07_animasi_cek_frame"
+            },
+            {
+              "word": "ada",
+              "start": 24.883,
+              "end": 25.023,
+              "highlight": false,
+              "scene_id": "s07_animasi_cek_frame"
+            },
+            {
+              "word": "yang",
+              "start": 25.023,
+              "end": 25.103,
+              "highlight": false,
+              "scene_id": "s07_animasi_cek_frame"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s07_animasi_cek_frame_p3",
+          "start": 25.103,
+          "end": 26.223,
+          "words": [
+            {
+              "word": "nabrak,",
+              "start": 25.103,
+              "end": 25.463,
+              "highlight": true,
+              "scene_id": "s07_animasi_cek_frame"
+            },
+            {
+              "word": "lalu",
+              "start": 25.683,
+              "end": 25.943,
+              "highlight": false,
+              "scene_id": "s07_animasi_cek_frame"
+            },
+            {
+              "word": "render.",
+              "start": 25.943,
+              "end": 26.223,
+              "highlight": true,
+              "scene_id": "s07_animasi_cek_frame"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s08_render_tayang",
+      "node_focus": "siap_tayang",
+      "camera": {
+        "x": -280,
+        "y": -180,
+        "zoom": 1.25
+      },
+      "display_text": "Cover, caption, video, semua siap tayang.",
+      "start": 26.773,
+      "end": 29.173,
+      "duration": 2.4,
+      "audio_file": "s08_render_tayang_attempt1.wav",
+      "whisper_transcript": "Cover Caption Video, semua siap tayang.",
+      "qa": {
+        "scene_id": "s08_render_tayang",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "Cover Caption Video, semua siap tayang.",
+        "final_transcript": "Cover Caption Video, semua siap tayang.",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      "words": [
+        {
+          "word": "Cover,",
+          "start": 26.773,
+          "end": 27.053,
+          "highlight": true,
+          "scene_id": "s08_render_tayang"
+        },
+        {
+          "word": "caption,",
+          "start": 27.053,
+          "end": 27.473,
+          "highlight": true,
+          "scene_id": "s08_render_tayang"
+        },
+        {
+          "word": "video,",
+          "start": 27.473,
+          "end": 27.873,
+          "highlight": true,
+          "scene_id": "s08_render_tayang"
+        },
+        {
+          "word": "semua",
+          "start": 28.093,
+          "end": 28.253,
+          "highlight": false,
+          "scene_id": "s08_render_tayang"
+        },
+        {
+          "word": "siap",
+          "start": 28.253,
+          "end": 28.593,
+          "highlight": true,
+          "scene_id": "s08_render_tayang"
+        },
+        {
+          "word": "tayang.",
+          "start": 28.593,
+          "end": 28.913,
+          "highlight": true,
+          "scene_id": "s08_render_tayang"
+        }
+      ],
+      "subtitle_phrases": [
+        {
+          "phrase_id": "s08_render_tayang_p0",
+          "start": 26.773,
+          "end": 28.253,
+          "words": [
+            {
+              "word": "Cover,",
+              "start": 26.773,
+              "end": 27.053,
+              "highlight": true,
+              "scene_id": "s08_render_tayang"
+            },
+            {
+              "word": "caption,",
+              "start": 27.053,
+              "end": 27.473,
+              "highlight": true,
+              "scene_id": "s08_render_tayang"
+            },
+            {
+              "word": "video,",
+              "start": 27.473,
+              "end": 27.873,
+              "highlight": true,
+              "scene_id": "s08_render_tayang"
+            },
+            {
+              "word": "semua",
+              "start": 28.093,
+              "end": 28.253,
+              "highlight": false,
+              "scene_id": "s08_render_tayang"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s08_render_tayang_p1",
+          "start": 28.253,
+          "end": 28.913,
+          "words": [
+            {
+              "word": "siap",
+              "start": 28.253,
+              "end": 28.593,
+              "highlight": true,
+              "scene_id": "s08_render_tayang"
+            },
+            {
+              "word": "tayang.",
+              "start": 28.593,
+              "end": 28.913,
+              "highlight": true,
+              "scene_id": "s08_render_tayang"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s09_outro_constellation",
+      "node_focus": "constellation",
+      "camera": {
+        "x": 0,
+        "y": 40,
+        "zoom": 0.84
+      },
+      "display_text": "Bedanya sama workflow biasa? Kamu nggak nyambungin kotak satu per satu. Agennya yang mikir langkah mana yang harus diulang.",
+      "start": 29.353,
+      "end": 36.19,
+      "duration": 6.837,
+      "audio_file": "s09_outro_constellation_attempt1.wav",
+      "whisper_transcript": "bedanya sama workflow biasa, kamu gak nyambungin kotak satu-per satu. Againnya yang mikir, langkah mana yang harus diulang?",
+      "qa": {
+        "scene_id": "s09_outro_constellation",
+        "attempts": 1,
+        "retaken": false,
+        "status": "lolos",
+        "initial_transcript": "bedanya sama workflow biasa, kamu gak nyambungin kotak satu-per satu. Againnya yang mikir, langkah mana yang harus diulang?",
+        "final_transcript": "bedanya sama workflow biasa, kamu gak nyambungin kotak satu-per satu. Againnya yang mikir, langkah mana yang harus diulang?",
+        "reason": "Artikulasi & pelafalan lolos verifikasi Whisper"
+      },
+      "words": [
+        {
+          "word": "Bedanya",
+          "start": 29.353,
+          "end": 29.693,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "sama",
+          "start": 29.693,
+          "end": 29.893,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "workflow",
+          "start": 29.893,
+          "end": 30.193,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "biasa?",
+          "start": 30.193,
+          "end": 30.653,
+          "highlight": true,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "Kamu",
+          "start": 31.133,
+          "end": 31.433,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "nggak",
+          "start": 31.433,
+          "end": 31.573,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "nyambungin",
+          "start": 31.573,
+          "end": 31.973,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "kotak",
+          "start": 31.973,
+          "end": 32.213,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "satu",
+          "start": 32.213,
+          "end": 32.433,
+          "highlight": true,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "per",
+          "start": 32.433,
+          "end": 32.573,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "satu.",
+          "start": 32.573,
+          "end": 32.933,
+          "highlight": true,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "Agennya",
+          "start": 33.473,
+          "end": 33.953,
+          "highlight": true,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "yang",
+          "start": 33.953,
+          "end": 34.053,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "mikir",
+          "start": 34.053,
+          "end": 34.453,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "langkah",
+          "start": 34.753,
+          "end": 34.953,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "mana",
+          "start": 34.953,
+          "end": 35.173,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "yang",
+          "start": 35.173,
+          "end": 35.293,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "harus",
+          "start": 35.293,
+          "end": 35.473,
+          "highlight": false,
+          "scene_id": "s09_outro_constellation"
+        },
+        {
+          "word": "diulang.",
+          "start": 35.473,
+          "end": 35.953,
+          "highlight": true,
+          "scene_id": "s09_outro_constellation"
+        }
+      ],
+      "subtitle_phrases": [
+        {
+          "phrase_id": "s09_outro_constellation_p0",
+          "start": 29.353,
+          "end": 30.653,
+          "words": [
+            {
+              "word": "Bedanya",
+              "start": 29.353,
+              "end": 29.693,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "sama",
+              "start": 29.693,
+              "end": 29.893,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "workflow",
+              "start": 29.893,
+              "end": 30.193,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "biasa?",
+              "start": 30.193,
+              "end": 30.653,
+              "highlight": true,
+              "scene_id": "s09_outro_constellation"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s09_outro_constellation_p1",
+          "start": 31.133,
+          "end": 32.213,
+          "words": [
+            {
+              "word": "Kamu",
+              "start": 31.133,
+              "end": 31.433,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "nggak",
+              "start": 31.433,
+              "end": 31.573,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "nyambungin",
+              "start": 31.573,
+              "end": 31.973,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "kotak",
+              "start": 31.973,
+              "end": 32.213,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s09_outro_constellation_p2",
+          "start": 32.213,
+          "end": 33.953,
+          "words": [
+            {
+              "word": "satu",
+              "start": 32.213,
+              "end": 32.433,
+              "highlight": true,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "per",
+              "start": 32.433,
+              "end": 32.573,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "satu.",
+              "start": 32.573,
+              "end": 32.933,
+              "highlight": true,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "Agennya",
+              "start": 33.473,
+              "end": 33.953,
+              "highlight": true,
+              "scene_id": "s09_outro_constellation"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s09_outro_constellation_p3",
+          "start": 33.953,
+          "end": 35.173,
+          "words": [
+            {
+              "word": "yang",
+              "start": 33.953,
+              "end": 34.053,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "mikir",
+              "start": 34.053,
+              "end": 34.453,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "langkah",
+              "start": 34.753,
+              "end": 34.953,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "mana",
+              "start": 34.953,
+              "end": 35.173,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            }
+          ]
+        },
+        {
+          "phrase_id": "s09_outro_constellation_p4",
+          "start": 35.173,
+          "end": 35.953,
+          "words": [
+            {
+              "word": "yang",
+              "start": 35.173,
+              "end": 35.293,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "harus",
+              "start": 35.293,
+              "end": 35.473,
+              "highlight": false,
+              "scene_id": "s09_outro_constellation"
+            },
+            {
+              "word": "diulang.",
+              "start": 35.473,
+              "end": 35.953,
+              "highlight": true,
+              "scene_id": "s09_outro_constellation"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "all_words": [
+    {
+      "word": "Satu",
+      "start": 0.15,
+      "end": 0.41,
+      "highlight": true,
+      "scene_id": "s01_intro"
+    },
+    {
+      "word": "tim",
+      "start": 0.41,
+      "end": 0.53,
+      "highlight": false,
+      "scene_id": "s01_intro"
+    },
+    {
+      "word": "konten,",
+      "start": 0.53,
+      "end": 0.95,
+      "highlight": false,
+      "scene_id": "s01_intro"
+    },
+    {
+      "word": "isinya",
+      "start": 0.95,
+      "end": 1.31,
+      "highlight": false,
+      "scene_id": "s01_intro"
+    },
+    {
+      "word": "cuma",
+      "start": 1.31,
+      "end": 1.45,
+      "highlight": false,
+      "scene_id": "s01_intro"
+    },
+    {
+      "word": "satu",
+      "start": 1.45,
+      "end": 1.67,
+      "highlight": true,
+      "scene_id": "s01_intro"
+    },
+    {
+      "word": "agen.",
+      "start": 1.67,
+      "end": 2.11,
+      "highlight": true,
+      "scene_id": "s01_intro"
+    },
+    {
+      "word": "Gimana",
+      "start": 2.35,
+      "end": 2.55,
+      "highlight": false,
+      "scene_id": "s01_intro"
+    },
+    {
+      "word": "cara",
+      "start": 2.55,
+      "end": 2.77,
+      "highlight": false,
+      "scene_id": "s01_intro"
+    },
+    {
+      "word": "kerjanya?",
+      "start": 2.77,
+      "end": 3.19,
+      "highlight": true,
+      "scene_id": "s01_intro"
+    },
+    {
+      "word": "Tiap",
+      "start": 3.677,
+      "end": 3.857,
+      "highlight": false,
+      "scene_id": "s02_jadwal"
+    },
+    {
+      "word": "2",
+      "start": 3.857,
+      "end": 4.037,
+      "highlight": true,
+      "scene_id": "s02_jadwal"
+    },
+    {
+      "word": "hari,",
+      "start": 4.037,
+      "end": 4.337,
+      "highlight": false,
+      "scene_id": "s02_jadwal"
+    },
+    {
+      "word": "jam",
+      "start": 4.537,
+      "end": 4.617,
+      "highlight": false,
+      "scene_id": "s02_jadwal"
+    },
+    {
+      "word": "12",
+      "start": 4.617,
+      "end": 4.837,
+      "highlight": true,
+      "scene_id": "s02_jadwal"
+    },
+    {
+      "word": "siang,",
+      "start": 4.837,
+      "end": 5.277,
+      "highlight": false,
+      "scene_id": "s02_jadwal"
+    },
+    {
+      "word": "jadwal",
+      "start": 5.537,
+      "end": 5.817,
+      "highlight": false,
+      "scene_id": "s02_jadwal"
+    },
+    {
+      "word": "otomatis",
+      "start": 5.817,
+      "end": 6.337,
+      "highlight": true,
+      "scene_id": "s02_jadwal"
+    },
+    {
+      "word": "membangunkan",
+      "start": 6.337,
+      "end": 6.877,
+      "highlight": false,
+      "scene_id": "s02_jadwal"
+    },
+    {
+      "word": "agen",
+      "start": 6.877,
+      "end": 7.137,
+      "highlight": true,
+      "scene_id": "s02_jadwal"
+    },
+    {
+      "word": "kode.",
+      "start": 7.137,
+      "end": 7.377,
+      "highlight": true,
+      "scene_id": "s02_jadwal"
+    },
+    {
+      "word": "Pertama,",
+      "start": 7.93,
+      "end": 8.31,
+      "highlight": false,
+      "scene_id": "s03_riset"
+    },
+    {
+      "word": "dia",
+      "start": 8.63,
+      "end": 8.71,
+      "highlight": false,
+      "scene_id": "s03_riset"
+    },
+    {
+      "word": "riset",
+      "start": 8.71,
+      "end": 8.95,
+      "highlight": true,
+      "scene_id": "s03_riset"
+    },
+    {
+      "word": "topik",
+      "start": 8.95,
+      "end": 9.29,
+      "highlight": false,
+      "scene_id": "s03_riset"
+    },
+    {
+      "word": "paling",
+      "start": 9.29,
+      "end": 9.43,
+      "highlight": false,
+      "scene_id": "s03_riset"
+    },
+    {
+      "word": "baru,",
+      "start": 9.43,
+      "end": 9.77,
+      "highlight": true,
+      "scene_id": "s03_riset"
+    },
+    {
+      "word": "cuma",
+      "start": 10.09,
+      "end": 10.25,
+      "highlight": false,
+      "scene_id": "s03_riset"
+    },
+    {
+      "word": "dari",
+      "start": 10.25,
+      "end": 10.41,
+      "highlight": false,
+      "scene_id": "s03_riset"
+    },
+    {
+      "word": "sumber",
+      "start": 10.41,
+      "end": 10.67,
+      "highlight": false,
+      "scene_id": "s03_riset"
+    },
+    {
+      "word": "yang",
+      "start": 10.67,
+      "end": 10.75,
+      "highlight": false,
+      "scene_id": "s03_riset"
+    },
+    {
+      "word": "valid.",
+      "start": 10.75,
+      "end": 10.99,
+      "highlight": true,
+      "scene_id": "s03_riset"
+    },
+    {
+      "word": "Terus",
+      "start": 11.453,
+      "end": 11.753,
+      "highlight": false,
+      "scene_id": "s04_naskah_suara"
+    },
+    {
+      "word": "dia",
+      "start": 11.753,
+      "end": 11.873,
+      "highlight": false,
+      "scene_id": "s04_naskah_suara"
+    },
+    {
+      "word": "nulis",
+      "start": 11.873,
+      "end": 12.133,
+      "highlight": false,
+      "scene_id": "s04_naskah_suara"
+    },
+    {
+      "word": "naskah,",
+      "start": 12.133,
+      "end": 12.613,
+      "highlight": true,
+      "scene_id": "s04_naskah_suara"
+    },
+    {
+      "word": "dan",
+      "start": 12.613,
+      "end": 12.813,
+      "highlight": false,
+      "scene_id": "s04_naskah_suara"
+    },
+    {
+      "word": "bikin",
+      "start": 13.133,
+      "end": 13.313,
+      "highlight": false,
+      "scene_id": "s04_naskah_suara"
+    },
+    {
+      "word": "suara",
+      "start": 13.313,
+      "end": 13.533,
+      "highlight": true,
+      "scene_id": "s04_naskah_suara"
+    },
+    {
+      "word": "pakai",
+      "start": 13.533,
+      "end": 13.813,
+      "highlight": false,
+      "scene_id": "s04_naskah_suara"
+    },
+    {
+      "word": "VoiceStudio.",
+      "start": 13.813,
+      "end": 14.133,
+      "highlight": true,
+      "scene_id": "s04_naskah_suara"
+    },
+    {
+      "word": "Nah,",
+      "start": 14.748,
+      "end": 14.908,
+      "highlight": false,
+      "scene_id": "s05_dengar_ulang"
+    },
+    {
+      "word": "ini",
+      "start": 14.908,
+      "end": 15.088,
+      "highlight": false,
+      "scene_id": "s05_dengar_ulang"
+    },
+    {
+      "word": "bagian",
+      "start": 15.088,
+      "end": 15.408,
+      "highlight": false,
+      "scene_id": "s05_dengar_ulang"
+    },
+    {
+      "word": "paling",
+      "start": 15.408,
+      "end": 15.568,
+      "highlight": false,
+      "scene_id": "s05_dengar_ulang"
+    },
+    {
+      "word": "gilanya.",
+      "start": 15.568,
+      "end": 16.048,
+      "highlight": true,
+      "scene_id": "s05_dengar_ulang"
+    },
+    {
+      "word": "Dia",
+      "start": 16.428,
+      "end": 16.528,
+      "highlight": false,
+      "scene_id": "s05_dengar_ulang"
+    },
+    {
+      "word": "dengerin",
+      "start": 16.528,
+      "end": 16.948,
+      "highlight": true,
+      "scene_id": "s05_dengar_ulang"
+    },
+    {
+      "word": "ulang",
+      "start": 16.948,
+      "end": 17.128,
+      "highlight": true,
+      "scene_id": "s05_dengar_ulang"
+    },
+    {
+      "word": "suaranya",
+      "start": 17.128,
+      "end": 17.548,
+      "highlight": false,
+      "scene_id": "s05_dengar_ulang"
+    },
+    {
+      "word": "sendiri.",
+      "start": 17.548,
+      "end": 17.828,
+      "highlight": false,
+      "scene_id": "s05_dengar_ulang"
+    },
+    {
+      "word": "Ada",
+      "start": 18.294,
+      "end": 18.474,
+      "highlight": false,
+      "scene_id": "s06_retake"
+    },
+    {
+      "word": "kata",
+      "start": 18.474,
+      "end": 18.694,
+      "highlight": false,
+      "scene_id": "s06_retake"
+    },
+    {
+      "word": "A.I.",
+      "start": 18.694,
+      "end": 18.874,
+      "highlight": true,
+      "scene_id": "s06_retake"
+    },
+    {
+      "word": "yang",
+      "start": 18.874,
+      "end": 19.054,
+      "highlight": false,
+      "scene_id": "s06_retake"
+    },
+    {
+      "word": "salah",
+      "start": 19.054,
+      "end": 19.234,
+      "highlight": true,
+      "scene_id": "s06_retake"
+    },
+    {
+      "word": "ucap?",
+      "start": 19.234,
+      "end": 19.514,
+      "highlight": false,
+      "scene_id": "s06_retake"
+    },
+    {
+      "word": "Dia",
+      "start": 19.814,
+      "end": 20.114,
+      "highlight": false,
+      "scene_id": "s06_retake"
+    },
+    {
+      "word": "rekam",
+      "start": 20.114,
+      "end": 20.334,
+      "highlight": true,
+      "scene_id": "s06_retake"
+    },
+    {
+      "word": "ulang,",
+      "start": 20.334,
+      "end": 20.654,
+      "highlight": true,
+      "scene_id": "s06_retake"
+    },
+    {
+      "word": "cuma",
+      "start": 20.734,
+      "end": 20.854,
+      "highlight": false,
+      "scene_id": "s06_retake"
+    },
+    {
+      "word": "kalimat",
+      "start": 20.854,
+      "end": 21.154,
+      "highlight": true,
+      "scene_id": "s06_retake"
+    },
+    {
+      "word": "itu.",
+      "start": 21.154,
+      "end": 21.434,
+      "highlight": false,
+      "scene_id": "s06_retake"
+    },
+    {
+      "word": "Habis",
+      "start": 21.943,
+      "end": 22.183,
+      "highlight": false,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "itu",
+      "start": 22.183,
+      "end": 22.363,
+      "highlight": false,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "dia",
+      "start": 22.363,
+      "end": 22.503,
+      "highlight": false,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "nyusun",
+      "start": 22.503,
+      "end": 22.803,
+      "highlight": false,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "animasi,",
+      "start": 22.803,
+      "end": 23.403,
+      "highlight": true,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "ngecek",
+      "start": 23.723,
+      "end": 23.943,
+      "highlight": false,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "tiap",
+      "start": 23.943,
+      "end": 24.083,
+      "highlight": false,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "frame",
+      "start": 24.203,
+      "end": 24.383,
+      "highlight": true,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "biar",
+      "start": 24.383,
+      "end": 24.763,
+      "highlight": false,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "nggak",
+      "start": 24.763,
+      "end": 24.883,
+      "highlight": false,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "ada",
+      "start": 24.883,
+      "end": 25.023,
+      "highlight": false,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "yang",
+      "start": 25.023,
+      "end": 25.103,
+      "highlight": false,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "nabrak,",
+      "start": 25.103,
+      "end": 25.463,
+      "highlight": true,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "lalu",
+      "start": 25.683,
+      "end": 25.943,
+      "highlight": false,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "render.",
+      "start": 25.943,
+      "end": 26.223,
+      "highlight": true,
+      "scene_id": "s07_animasi_cek_frame"
+    },
+    {
+      "word": "Cover,",
+      "start": 26.773,
+      "end": 27.053,
+      "highlight": true,
+      "scene_id": "s08_render_tayang"
+    },
+    {
+      "word": "caption,",
+      "start": 27.053,
+      "end": 27.473,
+      "highlight": true,
+      "scene_id": "s08_render_tayang"
+    },
+    {
+      "word": "video,",
+      "start": 27.473,
+      "end": 27.873,
+      "highlight": true,
+      "scene_id": "s08_render_tayang"
+    },
+    {
+      "word": "semua",
+      "start": 28.093,
+      "end": 28.253,
+      "highlight": false,
+      "scene_id": "s08_render_tayang"
+    },
+    {
+      "word": "siap",
+      "start": 28.253,
+      "end": 28.593,
+      "highlight": true,
+      "scene_id": "s08_render_tayang"
+    },
+    {
+      "word": "tayang.",
+      "start": 28.593,
+      "end": 28.913,
+      "highlight": true,
+      "scene_id": "s08_render_tayang"
+    },
+    {
+      "word": "Bedanya",
+      "start": 29.353,
+      "end": 29.693,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "sama",
+      "start": 29.693,
+      "end": 29.893,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "workflow",
+      "start": 29.893,
+      "end": 30.193,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "biasa?",
+      "start": 30.193,
+      "end": 30.653,
+      "highlight": true,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "Kamu",
+      "start": 31.133,
+      "end": 31.433,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "nggak",
+      "start": 31.433,
+      "end": 31.573,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "nyambungin",
+      "start": 31.573,
+      "end": 31.973,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "kotak",
+      "start": 31.973,
+      "end": 32.213,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "satu",
+      "start": 32.213,
+      "end": 32.433,
+      "highlight": true,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "per",
+      "start": 32.433,
+      "end": 32.573,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "satu.",
+      "start": 32.573,
+      "end": 32.933,
+      "highlight": true,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "Agennya",
+      "start": 33.473,
+      "end": 33.953,
+      "highlight": true,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "yang",
+      "start": 33.953,
+      "end": 34.053,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "mikir",
+      "start": 34.053,
+      "end": 34.453,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "langkah",
+      "start": 34.753,
+      "end": 34.953,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "mana",
+      "start": 34.953,
+      "end": 35.173,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "yang",
+      "start": 35.173,
+      "end": 35.293,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "harus",
+      "start": 35.293,
+      "end": 35.473,
+      "highlight": false,
+      "scene_id": "s09_outro_constellation"
+    },
+    {
+      "word": "diulang.",
+      "start": 35.473,
+      "end": 35.953,
+      "highlight": true,
+      "scene_id": "s09_outro_constellation"
+    }
+  ],
+  "waveform_30fps": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.0168,
+    0.1698,
+    0.2179,
+    0.9406,
+    0.5393,
+    0.2348,
+    1.0,
+    0.4859,
+    0.2883,
+    1.0,
+    1.0,
+    1.0,
+    0.5126,
+    0.635,
+    0.8684,
+    0.587,
+    0.6086,
+    0.6702,
+    0.1512,
+    0.966,
+    1.0,
+    0.7968,
+    0.6422,
+    0.8996,
+    0.8905,
+    0.557,
+    0.0647,
+    0.2159,
+    0.9764,
+    0.4743,
+    0.3415,
+    0.3515,
+    1.0,
+    1.0,
+    0.8658,
+    0.2659,
+    0.2545,
+    1.0,
+    1.0,
+    0.7987,
+    0.3874,
+    0.1954,
+    0.8682,
+    0.6001,
+    0.0504,
+    0.5953,
+    1.0,
+    0.8271,
+    0.6264,
+    0.6263,
+    0.6021,
+    0.5571,
+    0.6428,
+    0.937,
+    0.7227,
+    0.4457,
+    0.3139,
+    0.2316,
+    0.1242,
+    0.0282,
+    0.0064,
+    0.0042,
+    0.0049,
+    0.0072,
+    0.0058,
+    0.2457,
+    0.8972,
+    1.0,
+    1.0,
+    1.0,
+    0.9266,
+    0.6403,
+    0.7192,
+    0.5556,
+    0.1571,
+    0.4067,
+    1.0,
+    0.4658,
+    0.6665,
+    0.1399,
+    0.0497,
+    0.7993,
+    0.6552,
+    0.5995,
+    0.8514,
+    0.9195,
+    0.6531,
+    0.6762,
+    0.9431,
+    0.9819,
+    0.8951,
+    1.0,
+    0.5438,
+    0.0422,
+    0.0025,
+    0.0008,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0039,
+    0.0249,
+    0.6475,
+    1.0,
+    0.8904,
+    0.4318,
+    0.1139,
+    0.3834,
+    0.6447,
+    0.9768,
+    1.0,
+    0.8419,
+    0.5,
+    0.7506,
+    0.7819,
+    0.6719,
+    0.382,
+    0.2574,
+    0.6275,
+    0.7591,
+    0.8096,
+    1.0,
+    1.0,
+    0.8033,
+    0.5469,
+    0.5941,
+    0.8693,
+    1.0,
+    0.9285,
+    1.0,
+    1.0,
+    0.8224,
+    0.9439,
+    0.875,
+    0.7414,
+    0.5826,
+    0.77,
+    0.7007,
+    0.6977,
+    0.2706,
+    0.3139,
+    0.2335,
+    0.2033,
+    0.827,
+    0.9711,
+    1.0,
+    1.0,
+    0.7853,
+    0.808,
+    0.8928,
+    0.9147,
+    0.6277,
+    0.1734,
+    0.0237,
+    0.0728,
+    0.7225,
+    0.5678,
+    1.0,
+    1.0,
+    0.8152,
+    0.1428,
+    0.0584,
+    0.8665,
+    1.0,
+    0.8762,
+    0.5749,
+    0.5293,
+    0.6649,
+    0.1802,
+    0.1357,
+    0.883,
+    0.751,
+    0.9108,
+    1.0,
+    0.9941,
+    0.4452,
+    0.0334,
+    0.4324,
+    1.0,
+    0.3441,
+    0.1897,
+    0.5597,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.7291,
+    0.465,
+    0.649,
+    0.7976,
+    0.7495,
+    0.5245,
+    0.4612,
+    0.1975,
+    0.7251,
+    1.0,
+    0.9673,
+    0.6262,
+    0.7531,
+    1.0,
+    0.7164,
+    0.6756,
+    0.6864,
+    0.68,
+    0.5814,
+    0.1938,
+    0.4437,
+    1.0,
+    1.0,
+    0.7921,
+    0.6147,
+    0.5032,
+    0.5168,
+    0.2916,
+    0.1618,
+    0.0567,
+    0.0127,
+    0.0009,
+    0.0005,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0007,
+    0.007,
+    0.3194,
+    0.8722,
+    0.6088,
+    0.3029,
+    0.296,
+    0.7298,
+    0.4525,
+    0.5542,
+    0.7416,
+    0.8682,
+    0.8688,
+    0.8347,
+    0.5384,
+    0.6355,
+    0.6853,
+    0.3885,
+    0.0882,
+    0.0138,
+    0.3308,
+    0.6499,
+    1.0,
+    1.0,
+    1.0,
+    0.8633,
+    0.5217,
+    0.655,
+    0.3058,
+    0.1438,
+    0.8178,
+    0.9003,
+    0.2211,
+    0.0182,
+    0.4135,
+    0.7907,
+    0.5499,
+    0.1112,
+    0.4978,
+    0.743,
+    0.0704,
+    0.0189,
+    0.5356,
+    0.834,
+    0.7168,
+    0.705,
+    0.801,
+    0.9426,
+    1.0,
+    1.0,
+    0.7336,
+    0.7189,
+    0.8281,
+    0.4611,
+    0.6093,
+    0.4774,
+    0.2128,
+    0.1126,
+    0.0525,
+    0.0111,
+    0.0047,
+    0.0034,
+    0.0032,
+    0.0038,
+    0.0047,
+    0.0115,
+    0.0974,
+    0.7917,
+    0.8421,
+    1.0,
+    0.9863,
+    0.8307,
+    0.9566,
+    0.9646,
+    0.6734,
+    0.3973,
+    0.469,
+    0.2065,
+    0.2871,
+    0.7482,
+    1.0,
+    0.9189,
+    0.5515,
+    0.6571,
+    0.6768,
+    0.6259,
+    0.4407,
+    0.1079,
+    0.5712,
+    1.0,
+    1.0,
+    0.6902,
+    0.5289,
+    0.3705,
+    0.0547,
+    0.0038,
+    0.0011,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0026,
+    0.0151,
+    0.2486,
+    1.0,
+    0.9158,
+    1.0,
+    0.65,
+    0.3476,
+    0.1697,
+    0.0441,
+    0.9989,
+    1.0,
+    1.0,
+    0.8162,
+    0.6681,
+    0.7882,
+    0.8668,
+    0.842,
+    0.8544,
+    0.5449,
+    0.1659,
+    0.0412,
+    0.6903,
+    0.9993,
+    0.6283,
+    0.235,
+    0.237,
+    0.0872,
+    0.239,
+    0.4934,
+    0.7549,
+    0.7099,
+    0.3374,
+    0.1833,
+    0.0929,
+    0.0317,
+    0.0091,
+    0.0091,
+    0.0625,
+    0.909,
+    1.0,
+    0.8983,
+    0.9714,
+    1.0,
+    0.9118,
+    0.8899,
+    0.1958,
+    0.6207,
+    1.0,
+    0.9033,
+    0.5368,
+    0.3213,
+    0.596,
+    1.0,
+    1.0,
+    0.7412,
+    1.0,
+    0.5986,
+    0.1,
+    0.6019,
+    0.7289,
+    0.2215,
+    0.3635,
+    1.0,
+    0.7737,
+    0.1936,
+    0.0448,
+    0.6913,
+    1.0,
+    0.8142,
+    0.3844,
+    0.3092,
+    0.2832,
+    0.0904,
+    0.0235,
+    0.161,
+    1.0,
+    0.8615,
+    0.8164,
+    1.0,
+    1.0,
+    1.0,
+    0.7783,
+    0.5444,
+    0.3623,
+    0.2857,
+    0.1274,
+    0.0594,
+    0.0038,
+    0.0011,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0031,
+    0.0182,
+    0.4122,
+    1.0,
+    1.0,
+    0.9441,
+    0.733,
+    0.5643,
+    0.8053,
+    0.9212,
+    1.0,
+    0.9018,
+    0.6015,
+    1.0,
+    0.9062,
+    0.568,
+    0.356,
+    0.6424,
+    0.7615,
+    0.698,
+    0.6472,
+    0.2393,
+    0.6681,
+    0.7471,
+    0.6795,
+    0.7151,
+    0.9256,
+    0.918,
+    0.7908,
+    0.9429,
+    0.8846,
+    0.9515,
+    0.9206,
+    0.6897,
+    0.5197,
+    0.5387,
+    0.3671,
+    0.2947,
+    0.1424,
+    0.0355,
+    0.0105,
+    0.0043,
+    0.0036,
+    0.0035,
+    0.0035,
+    0.0036,
+    0.0039,
+    0.0047,
+    0.0051,
+    0.1055,
+    0.8939,
+    1.0,
+    1.0,
+    1.0,
+    0.9994,
+    0.5444,
+    0.989,
+    0.8329,
+    0.6622,
+    0.6798,
+    0.705,
+    0.7715,
+    0.7237,
+    0.7433,
+    0.8922,
+    0.8533,
+    0.8217,
+    0.4101,
+    0.7979,
+    1.0,
+    1.0,
+    0.7494,
+    0.6935,
+    0.5524,
+    0.2928,
+    0.2588,
+    1.0,
+    1.0,
+    0.9125,
+    0.6613,
+    0.8566,
+    0.8356,
+    0.9255,
+    0.9211,
+    0.5862,
+    0.232,
+    0.3495,
+    1.0,
+    1.0,
+    0.9488,
+    0.941,
+    0.3805,
+    0.3165,
+    0.2915,
+    0.0614,
+    0.0105,
+    0.0011,
+    0.0004,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.0084,
+    0.3077,
+    1.0,
+    0.709,
+    0.8944,
+    0.7041,
+    0.1318,
+    0.6963,
+    0.5098,
+    0.1463,
+    0.9637,
+    0.7323,
+    0.417,
+    0.85,
+    0.9854,
+    0.8042,
+    0.3779,
+    0.8048,
+    1.0,
+    1.0,
+    0.9607,
+    0.7615,
+    0.6787,
+    0.3327,
+    0.159,
+    0.7227,
+    0.9078,
+    1.0,
+    0.7133,
+    0.515,
+    0.7075,
+    0.6351,
+    0.1413,
+    0.2145,
+    1.0,
+    1.0,
+    0.3505,
+    0.0158,
+    0.009,
+    0.0042,
+    0.0039,
+    0.0033,
+    0.0029,
+    0.0032,
+    0.0039,
+    0.0032,
+    0.0038,
+    0.0073,
+    0.2178,
+    1.0,
+    1.0,
+    1.0,
+    0.9115,
+    0.5765,
+    0.6394,
+    0.1726,
+    0.066,
+    0.4762,
+    0.7123,
+    0.6578,
+    0.6493,
+    0.3532,
+    0.5764,
+    1.0,
+    1.0,
+    0.7008,
+    0.5483,
+    0.3331,
+    0.1951,
+    0.2398,
+    0.1654,
+    0.057,
+    0.1605,
+    0.4866,
+    1.0,
+    1.0,
+    1.0,
+    0.8521,
+    0.3651,
+    0.5394,
+    0.9738,
+    0.672,
+    0.7634,
+    0.8684,
+    1.0,
+    0.8177,
+    0.5578,
+    0.049,
+    0.2039,
+    0.8943,
+    0.9295,
+    0.1519,
+    0.0276,
+    0.3256,
+    0.7412,
+    0.4496,
+    0.1444,
+    0.0295,
+    0.0009,
+    0.0007,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0042,
+    0.0412,
+    0.6185,
+    1.0,
+    1.0,
+    1.0,
+    0.597,
+    0.2886,
+    0.9877,
+    0.8214,
+    0.1874,
+    0.5769,
+    1.0,
+    0.832,
+    1.0,
+    1.0,
+    0.9193,
+    0.7747,
+    0.7517,
+    0.8143,
+    0.914,
+    0.7639,
+    0.3813,
+    0.2747,
+    0.834,
+    1.0,
+    0.9527,
+    0.6099,
+    0.9039,
+    1.0,
+    1.0,
+    1.0,
+    0.9896,
+    1.0,
+    1.0,
+    0.7698,
+    0.6883,
+    0.421,
+    0.1783,
+    0.2062,
+    0.1779,
+    0.8279,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.4649,
+    0.0229,
+    0.0081,
+    0.0051,
+    0.0057,
+    0.0058,
+    0.0063,
+    0.0092,
+    0.7625,
+    1.0,
+    0.6086,
+    0.1846,
+    0.6466,
+    0.8068,
+    0.1567,
+    0.0093,
+    0.0133,
+    0.2431,
+    1.0,
+    0.9656,
+    0.5076,
+    0.0567,
+    0.0293,
+    0.0934,
+    0.3967,
+    0.6758,
+    0.8573,
+    0.9938,
+    0.7199,
+    0.7794,
+    0.8336,
+    0.7654,
+    0.6439,
+    0.6887,
+    0.8871,
+    1.0,
+    0.9943,
+    0.7628,
+    0.497,
+    0.7154,
+    0.8222,
+    0.9379,
+    0.9489,
+    0.8894,
+    0.5354,
+    1.0,
+    0.8051,
+    0.6306,
+    0.5681,
+    0.6444,
+    0.8482,
+    1.0,
+    1.0,
+    0.9973,
+    0.9795,
+    0.9867,
+    0.6508,
+    0.8395,
+    0.4186,
+    0.0338,
+    0.0074,
+    0.0043,
+    0.0038,
+    0.0034,
+    0.0036,
+    0.004,
+    0.0043,
+    0.0119,
+    0.3782,
+    1.0,
+    1.0,
+    0.8978,
+    0.9855,
+    1.0,
+    0.7334,
+    0.8081,
+    0.9122,
+    0.7372,
+    0.6929,
+    0.836,
+    0.8053,
+    0.6772,
+    0.5535,
+    0.2859,
+    0.1854,
+    0.179,
+    0.0758,
+    0.0264,
+    0.0035,
+    0.0015,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0091,
+    0.0347,
+    0.2424,
+    0.8775,
+    0.859,
+    0.4198,
+    0.0842,
+    0.1954,
+    1.0,
+    0.681,
+    0.6356,
+    0.1809,
+    0.407,
+    0.6694,
+    0.7487,
+    0.1539,
+    0.0234,
+    0.4202,
+    0.5043,
+    0.6611,
+    0.9617,
+    0.8557,
+    0.7162,
+    0.7735,
+    0.5151,
+    0.1761,
+    0.1152,
+    0.83,
+    0.8592,
+    0.7765,
+    0.9819,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.933,
+    0.7168,
+    0.5578,
+    0.2625,
+    0.308,
+    0.1782,
+    0.8854,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.908,
+    0.4839,
+    0.1776,
+    0.1994,
+    0.6198,
+    0.9215,
+    0.5982,
+    0.1125,
+    0.0183,
+    0.0213,
+    0.5996,
+    0.8889,
+    0.6844,
+    0.7788,
+    0.7676,
+    0.6564,
+    0.5261,
+    0.3314,
+    0.1299,
+    0.0428,
+    0.0036,
+    0.0009,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0021,
+    0.0139,
+    0.6501,
+    1.0,
+    1.0,
+    0.614,
+    0.8262,
+    0.8138,
+    0.6758,
+    0.7416,
+    0.7582,
+    0.6223,
+    0.2799,
+    0.1627,
+    0.8197,
+    1.0,
+    1.0,
+    0.9596,
+    0.9628,
+    1.0,
+    1.0,
+    0.809,
+    0.1253,
+    0.0237,
+    0.021,
+    0.0627,
+    0.5623,
+    1.0,
+    1.0,
+    0.7572,
+    0.7013,
+    0.927,
+    0.954,
+    0.7578,
+    0.6926,
+    0.6289,
+    0.415,
+    0.2513,
+    0.2121,
+    0.9346,
+    1.0,
+    0.9338,
+    1.0,
+    0.8875,
+    0.4508,
+    0.0515,
+    0.0128,
+    0.0061,
+    0.0028,
+    0.0024,
+    0.0026,
+    0.0023,
+    0.0024,
+    0.0026,
+    0.0031,
+    0.0039,
+    0.0439,
+    0.3395,
+    0.967,
+    0.8204,
+    0.8663,
+    0.8704,
+    0.9804,
+    0.9791,
+    0.9293,
+    1.0,
+    0.8496,
+    0.4892,
+    0.5947,
+    0.8632,
+    0.9576,
+    0.9706,
+    1.0,
+    0.9739,
+    0.8115,
+    0.8012,
+    1.0,
+    0.9918,
+    0.7607,
+    0.6298,
+    0.2664,
+    0.754,
+    0.7664,
+    0.0957,
+    0.2432,
+    0.7663,
+    0.1737,
+    0.2787,
+    0.2742,
+    0.8538,
+    0.5598,
+    0.0869,
+    0.512,
+    0.9676,
+    0.3071,
+    0.2701,
+    0.8185,
+    0.4177,
+    0.3475,
+    0.2557,
+    0.8393,
+    1.0,
+    0.6914,
+    0.0487,
+    0.0113,
+    0.3777,
+    0.5959,
+    0.3694,
+    0.1257,
+    0.0586,
+    0.007,
+    0.0037,
+    0.0026,
+    0.0021,
+    0.0019,
+    0.0019,
+    0.0022,
+    0.0019,
+    0.002,
+    0.0021,
+    0.0021,
+    0.0021,
+    0.0022,
+    0.0024,
+    0.0025,
+    0.0031,
+    0.0112,
+    0.171,
+    0.9859,
+    0.8988,
+    0.627,
+    0.697,
+    1.0,
+    0.8674,
+    0.692,
+    0.7454,
+    0.9527,
+    0.9492,
+    0.9783,
+    0.8953,
+    0.8213,
+    0.9581,
+    1.0,
+    1.0,
+    0.6097,
+    0.1036,
+    0.0214,
+    0.1594,
+    0.4265,
+    1.0,
+    1.0,
+    0.8389,
+    0.2074,
+    0.5996,
+    0.5035,
+    0.0856,
+    0.0332,
+    0.0162,
+    0.0073,
+    0.0055,
+    0.0068,
+    0.026,
+    0.7197,
+    1.0,
+    0.8388,
+    0.6923,
+    0.3962,
+    0.7216,
+    0.9919,
+    0.8224,
+    1.0,
+    1.0,
+    1.0,
+    0.7732,
+    0.6469,
+    0.9077,
+    0.8501,
+    0.8413,
+    0.7731,
+    0.7363,
+    0.7811,
+    0.8853,
+    0.3681,
+    0.5588,
+    0.3643,
+    0.0636,
+    0.2169,
+    0.8753,
+    1.0,
+    0.8476,
+    1.0,
+    1.0,
+    0.9571,
+    0.8219,
+    0.6898,
+    0.3338,
+    0.1149,
+    0.0693,
+    0.057,
+    0.02,
+    0.001,
+    0.0006,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

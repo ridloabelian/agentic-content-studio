@@ -1,0 +1,286 @@
+{
+  "episode_code": "ep02-p46",
+  "series": "B2B Playbook",
+  "part_label": "PART 46 · AGENTIC A.I.",
+  "title": "Satu Tim Konten, Isinya Cuma Satu Agen AI",
+  "cron_schedule": "0 12 2-30/2 * *",
+  "cron_human": "tiap 2 hari · 12:00 WIB · otomatis",
+  "voice_engine": "VoiceStudio Local (k2-fsa/OmniVoice)",
+  "voice_profile": "jasthink_id",
+  "asr_engine": "MLX Whisper (whisper-base-mlx · word timestamps)",
+  "scenes": [
+    {
+      "scene_id": "s01_intro",
+      "node_focus": "orchestrator",
+      "camera": {
+        "x": 0,
+        "y": 0,
+        "zoom": 1.0
+      },
+      "display_text": "Satu tim konten, isinya cuma satu agen. Gimana cara kerjanya?",
+      "tts_raw_text": "Satu tim konten, isinya cuma satu agen. Gimana cara kerjanya?",
+      "tts_phonetic_text": "Satu tim konten, isinya cuma satu agen. Gimana cara kerjanya? ...",
+      "highlight_words": [
+        "Satu",
+        "agen.",
+        "kerjanya?"
+      ],
+      "expected_keywords": [
+        "satu",
+        "tim",
+        "konten",
+        "isinya",
+        "cuma",
+        "agen",
+        "gimana",
+        "cara",
+        "kerjanya"
+      ]
+    },
+    {
+      "scene_id": "s02_jadwal",
+      "node_focus": "jadwal",
+      "camera": {
+        "x": -210,
+        "y": -540,
+        "zoom": 1.28
+      },
+      "display_text": "Tiap 2 hari, jam 12 siang, jadwal otomatis membangunkan agen kode.",
+      "tts_raw_text": "Tiap dua hari, jam dua belas siang, jadwal otomatis membangunkan agen kode.",
+      "tts_phonetic_text": "Tiap dua hari, jam dua belas siang, jadwal otomatis membangunkan agen kode. ...",
+      "highlight_words": [
+        "2",
+        "12",
+        "otomatis",
+        "agen",
+        "kode."
+      ],
+      "expected_keywords": [
+        "tiap",
+        "dua",
+        "hari",
+        "jam",
+        "belas",
+        "siang",
+        "jadwal",
+        "otomatis",
+        "membangunkan",
+        "agen",
+        "kode"
+      ]
+    },
+    {
+      "scene_id": "s03_riset",
+      "node_focus": "riset",
+      "camera": {
+        "x": 270,
+        "y": -440,
+        "zoom": 1.32
+      },
+      "display_text": "Pertama, dia riset topik paling baru, cuma dari sumber yang valid.",
+      "tts_raw_text": "Pertama, dia riset topik paling baru, cuma dari sumber yang valid.",
+      "tts_phonetic_text": "Pertama, dia riset topik paling baru, cuma dari sumber yang valid. ...",
+      "highlight_words": [
+        "riset",
+        "baru,",
+        "valid."
+      ],
+      "expected_keywords": [
+        "pertama",
+        "dia",
+        "riset",
+        "topik",
+        "paling",
+        "baru",
+        "cuma",
+        "dari",
+        "sumber",
+        "yang",
+        "valid"
+      ]
+    },
+    {
+      "scene_id": "s04_naskah_suara",
+      "node_focus": "suara",
+      "camera": {
+        "x": 330,
+        "y": 140,
+        "zoom": 1.26
+      },
+      "display_text": "Terus dia nulis naskah, dan bikin suara pakai VoiceStudio.",
+      "tts_raw_text": "Terus dia nulis naskah, dan bikin suara pakai VoiceStudio.",
+      "tts_phonetic_text": "Terus dia nulis naskah, dan bikin suara pakai Vois Studio. ...",
+      "highlight_words": [
+        "naskah,",
+        "suara",
+        "VoiceStudio."
+      ],
+      "expected_keywords": [
+        "terus",
+        "dia",
+        "nulis",
+        "naskah",
+        "dan",
+        "bikin",
+        "suara",
+        "pakai",
+        "voice",
+        "studio"
+      ]
+    },
+    {
+      "scene_id": "s05_dengar_ulang",
+      "node_focus": "dengar_ulang",
+      "camera": {
+        "x": 140,
+        "y": 540,
+        "zoom": 1.34
+      },
+      "display_text": "Nah, ini bagian paling gilanya. Dia dengerin ulang suaranya sendiri.",
+      "tts_raw_text": "Nah, ini bagian paling gilanya. Dia dengerin ulang suaranya sendiri.",
+      "tts_phonetic_text": "Nah, ini bagian paling gilanya. Dia dengerin ulang suaranya sendiri. ...",
+      "highlight_words": [
+        "gilanya.",
+        "dengerin",
+        "ulang"
+      ],
+      "expected_keywords": [
+        "nah",
+        "ini",
+        "bagian",
+        "paling",
+        "gilanya",
+        "dia",
+        "dengerin",
+        "ulang",
+        "suaranya",
+        "sendiri"
+      ]
+    },
+    {
+      "scene_id": "s06_retake",
+      "node_focus": "dengar_ulang",
+      "camera": {
+        "x": 140,
+        "y": 540,
+        "zoom": 1.34
+      },
+      "display_text": "Ada kata A.I. yang salah ucap? Dia rekam ulang, cuma kalimat itu.",
+      "tts_raw_text": "Ada kata A.I. yang salah ucap? Dia rekam ulang, cuma kalimat itu.",
+      "tts_phonetic_text": "Ada kata E-I yang salah ucap? Dia rekam ulang, cuma kalimat itu. ...",
+      "force_pronunciation_audit": "A.I.",
+      "highlight_words": [
+        "A.I.",
+        "salah",
+        "rekam",
+        "ulang,",
+        "kalimat"
+      ],
+      "expected_keywords": [
+        "ada",
+        "kata",
+        "yang",
+        "salah",
+        "ucap",
+        "dia",
+        "rekam",
+        "ulang",
+        "cuma",
+        "kalimat",
+        "itu"
+      ]
+    },
+    {
+      "scene_id": "s07_animasi_cek_frame",
+      "node_focus": "animasi",
+      "camera": {
+        "x": -220,
+        "y": 420,
+        "zoom": 1.28
+      },
+      "display_text": "Habis itu dia nyusun animasi, ngecek tiap frame biar nggak ada yang nabrak, lalu render.",
+      "tts_raw_text": "Habis itu dia nyusun animasi, ngecek tiap frame biar nggak ada yang nabrak, lalu render.",
+      "tts_phonetic_text": "Habis itu dia nyusun animasi, ngecek tiap frem biar nggak ada yang nabrak, lalu render. ...",
+      "highlight_words": [
+        "animasi,",
+        "frame",
+        "nabrak,",
+        "render."
+      ],
+      "expected_keywords": [
+        "habis",
+        "itu",
+        "dia",
+        "nyusun",
+        "animasi",
+        "ngecek",
+        "tiap",
+        "biar",
+        "ada",
+        "yang",
+        "nabrak",
+        "lalu",
+        "render"
+      ]
+    },
+    {
+      "scene_id": "s08_render_tayang",
+      "node_focus": "siap_tayang",
+      "camera": {
+        "x": -280,
+        "y": -180,
+        "zoom": 1.25
+      },
+      "display_text": "Cover, caption, video, semua siap tayang.",
+      "tts_raw_text": "Cover, caption, video, semua siap tayang.",
+      "tts_phonetic_text": "Kaver, kepsyen, video, semua siap tayang. ...",
+      "highlight_words": [
+        "Cover,",
+        "caption,",
+        "video,",
+        "siap",
+        "tayang."
+      ],
+      "expected_keywords": [
+        "video",
+        "semua",
+        "siap",
+        "tayang"
+      ]
+    },
+    {
+      "scene_id": "s09_outro_constellation",
+      "node_focus": "constellation",
+      "camera": {
+        "x": 0,
+        "y": 40,
+        "zoom": 0.84
+      },
+      "display_text": "Bedanya sama workflow biasa? Kamu nggak nyambungin kotak satu per satu. Agennya yang mikir langkah mana yang harus diulang.",
+      "tts_raw_text": "Bedanya sama workflow biasa? Kamu nggak nyambungin kotak satu per satu. Agennya yang mikir, langkah mana yang harus diulang.",
+      "tts_phonetic_text": "Bedanya sama work flow biasa? Kamu nggak nyambungin kotak satu per satu. Agennya yang mikir, langkah mana yang harus diulang. ...",
+      "highlight_words": [
+        "biasa?",
+        "satu",
+        "Agennya",
+        "diulang."
+      ],
+      "expected_keywords": [
+        "bedanya",
+        "sama",
+        "biasa",
+        "kamu",
+        "kotak",
+        "satu",
+        "agennya",
+        "yang",
+        "mikir",
+        "langkah",
+        "mana",
+        "harus",
+        "diulang"
+      ]
+    }
+  ],
+  "caption": "satu tim konten, isinya cuma satu agen AI 🤖\nriset, naskah, suara (VoiceStudio lokal), animasi, cek frame, render, sampai siap tayang.\n\njalan sendiri, termasuk dengerin ulang pakai Whisper & rekam ulang kalimat yang salah ucap.\n\n#aiagent #voicestudio #remotion #automation #agenticai #b2bplaybook"
+}

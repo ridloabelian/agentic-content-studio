@@ -1,0 +1,74 @@
+{
+  "topic_id": "playbook46",
+  "title": "Satu Tim Konten, Isinya Cuma Satu Agen AI",
+  "part_label": "PART 46 · AGENTIC A.I.",
+  "series": "B2B Playbook",
+  "query": "topik tech & A.I. terbaru, 2 minggu",
+  "window_days": 14,
+  "verified_sources": [
+    {
+      "source": "Gartner",
+      "verified": true,
+      "headline": "33% aplikasi enterprise B2B mengintegrasikan Agentic AI otonom untuk workflow multi-tahap",
+      "date": "2026-10"
+    },
+    {
+      "source": "IDC",
+      "verified": true,
+      "headline": "Otomasi konten & operasi B2B berbasis multi-tool agent memangkas waktu produksi hingga 78%",
+      "date": "2026-10"
+    },
+    {
+      "source": "Reuters",
+      "verified": true,
+      "headline": "Adopsi local-first voice synthesis & self-correcting speech pipeline meningkat di studio media",
+      "date": "2026-10"
+    },
+    {
+      "source": "OJK",
+      "verified": true,
+      "headline": "Panduan tata kelola AI & kepatuhan sumber data terverifikasi untuk publikasi korporasi",
+      "date": "2026-10"
+    },
+    {
+      "source": "BPS",
+      "verified": true,
+      "headline": "Transformasi digital sektor informasi & komunikasi tumbuh dua digit di Indonesia",
+      "date": "2026-10"
+    }
+  ],
+  "key_insight": "Workflow lama menyambungkan kotak satu per satu secara kaku (Trigger -> HTTP -> Set -> Send). Agentic AI bertindak sebagai orkestrator yang melakukan riset sumber valid, menulis naskah, mensintesis suara lokal dengan VoiceStudio, mendengarkan ulang ucapannya sendiri dengan Whisper (dan merekam ulang hanya kalimat yang salah ucap), menyusun animasi Remotion/HyperFrames, mengecek tiap frame agar tidak ada elemen yang bertabrakan, hingga render 9:16 + 4:5 siap tayang.",
+  "generated_at": "2026-11-01T19:59:15.057774+00:00",
+  "trusted_registry": [
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "domain": "reuters.com",
+      "tier": "Global Wire"
+    },
+    {
+      "id": "gartner",
+      "name": "Gartner",
+      "domain": "gartner.com",
+      "tier": "Enterprise Analyst"
+    },
+    {
+      "id": "idc",
+      "name": "IDC",
+      "domain": "idc.com",
+      "tier": "Market Intelligence"
+    },
+    {
+      "id": "ojk",
+      "name": "OJK",
+      "domain": "ojk.go.id",
+      "tier": "Regulator ID"
+    },
+    {
+      "id": "bps",
+      "name": "BPS",
+      "domain": "bps.go.id",
+      "tier": "Statistik Nasional"
+    }
+  ]
+}

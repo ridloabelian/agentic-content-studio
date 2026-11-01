@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, height=1920, initial-scale=1.0" />
+  <title>Agentic Content Studio · 9:16 Motion Canvas</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg-deep: #04060c;
+      --bg-panel: rgba(11, 15, 25, 0.88);
+      --text-primary: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent-orange: #f97316;
+      --accent-amber: #f59e0b;
+      --accent-blue: #0ea5e9;
+      --accent-indigo: #818cf8;
+      --accent-pink: #ec4899;
+      --accent-emerald: #10b981;
+      --accent-cyan: #38bdf8;
+      --accent-violet: #a855f7;
+      --accent-red: #ef4444;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: var(--bg-deep);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "SF Pro Display", "Segoe UI", sans-serif;
+    }
+
+    #stage {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 52%, rgba(14, 165, 233, 0.09) 0%, rgba(4, 6, 12, 0) 68%),
+        linear-gradient(180deg, #03050a 0%, #060a14 50%, #03050a 100%);
+    }
+
+    /* Ambient dynamic glow behind active region */
+    #ambient-aura {
+      position: absolute;
+      width: 960px;
+      height: 960px;
+      left: 60px;
+      top: 480px;
+      border-radius: 50%;
+      pointer-events: none;
+      filter: blur(95px);
+      opacity: 0.35;
+      background: radial-gradient(circle, var(--accent-orange) 0%, transparent 70%);
+      transform: translate3d(0, 0, 0);
+      will-change: transform, opacity, background;
+    }
+
+    /* Starfield canvas */
+    #stars-canvas {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Top Header Bar */
+    .header-bar {
+      position: absolute;
+      top: 136px;
+      left: 68px;
+      right: 68px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 40;
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: #ffffff;
+      color: #04060c;
+      font-weight: 900;
+      font-size: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 24px rgba(255, 255, 255, 0.35);
+    }
+
+    .brand-title {
+      font-size: 29px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #f8fafc;
+    }
+
+    .brand-right {
+      font-family: "JetBrains Mono", "SF Mono", Menlo, monospace;
+      font-size: 21px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      color: #cbd5e1;
+      text-transform: uppercase;
+    }
+
+    /* Top Karaoke Subtitle Pill */
+    .subtitle-zone {
+      position: absolute;
+      top: 238px;
+      left: 54px;
+      right: 54px;
+      display: flex;
+      justify-content: center;
+      z-index: 45;
+      pointer-events: none;
+    }
+
+    .subtitle-pill {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 14px 16px;
+      max-width: 960px;
+      padding: 24px 42px;
+      border-radius: 26px;
+      background: color-mix(in oklab, #0b101e 86%, transparent);
+      border: 1.5px solid color-mix(in oklab, #ffffff 18%, transparent);
+      box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.72),
+        0 0 40px rgba(56, 189, 248, 0.14);
+      backdrop-filter: blur(16px);
+      transform: translate3d(0, 0, 0);
+    }
+
+    .sub-word {
+      font-size: 50px;
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      color: rgba(248, 250, 252, 0.26);
+      transition: transform 0.08s ease-out, opacity 0.08s ease-out;
+    }
+
+    .sub-word.spoken {
+      color: #ffffff;
+    }
+
+    .sub-word.active {
+      color: #ffffff;
+      transform: scale(1.05);
+      text-shadow: 0 0 28px rgba(255, 255, 255, 0.55);
+    }
+
+    .sub-word.highlight.spoken,
+    .sub-word.highlight.active {
+      color: var(--active-SubColor, #38bdf8);
+      text-shadow: 0 0 34px var(--active-SubGlow, rgba(56, 189, 248, 0.75));
+    }
+
+    /* 2D Infinite World Canvas */
+    #world-viewport {
+      position: absolute;
+      inset: 0;
+      z-index: 10;
+      pointer-events: none;
+    }
+
+    #world-canvas {
+      position: absolute;
+      left: 540px;
+      top: 1030px;
+      width: 0;
+      height: 0;
+      transform-origin: 0 0;
+      will-change: transform;
+    }
+
+    /* SVG Constellation Layer */
+    #constellation-svg {
+      position: absolute;
+      left: -1200px;
+      top: -1200px;
+      width: 2400px;
+      height: 2400px;
+      overflow: visible;
+    }
+
+    /* Node Cards */
+    .node-card {
+      position: absolute;
+      transform: translate3d(-50%, -50%, 0);
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 22px 32px;
+      border-radius: 26px;
+      background: linear-gradient(145deg, rgba(16, 22, 36, 0.95), rgba(8, 12, 22, 0.95));
+      border: 2px solid color-mix(in oklab, var(--node-color, #f97316) 68%, #ffffff 16%);
+      box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.75),
+        0 0 38px color-mix(in oklab, var(--node-color, #f97316) 34%, transparent),
+        inset 0 1px 0 rgba(255, 255, 255, 0.18);
+      white-space: nowrap;
+      will-change: transform, opacity;
+    }
+
+    .node-card.central {
+      padding: 28px 40px;
+      border-radius: 30px;
+      border-width: 2.5px;
+      z-index: 15;
+    }
+
+    .node-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: 800;
+      color: #ffffff;
+      background: color-mix(in oklab, var(--node-color, #f97316) 32%, #090d16);
+      border: 1.5px solid color-mix(in oklab, var(--node-color, #f97316) 75%, #ffffff 20%);
+      box-shadow: 0 0 22px color-mix(in oklab, var(--node-color, #f97316) 45%, transparent);
+    }
+
+    .node-card.central .node-icon {
+      width: 78px;
+      height: 78px;
+      background: linear-gradient(135deg, #ea580c, #c2410c);
+      font-family: "JetBrains Mono", monospace;
+    }
+
+    .node-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .node-title {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+
+    .node-card.central .node-title {
+      font-size: 42px;
+      line-height: 1.05;
+    }
+
+    .node-sub {
+      font-family: "JetBrains Mono", "SF Mono", monospace;
+      font-size: 19px;
+      font-weight: 500;
+      color: var(--node-color, #cbd5e1);
+      opacity: 0.92;
+    }
+
+    /* Small Pill Badges on Canvas */
+    .canvas-pill {
+      position: absolute;
+      transform: translate3d(-50%, -50%, 0);
+      padding: 10px 22px;
+      border-radius: 14px;
+      background: rgba(12, 17, 29, 0.9);
+      border: 1.5px solid rgba(148, 163, 184, 0.28);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 19px;
+      font-weight: 600;
+      color: #cbd5e1;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .canvas-pill.verified {
+      border-color: rgba(56, 189, 248, 0.65);
+      color: #f8fafc;
+      background: rgba(10, 25, 47, 0.92);
+      box-shadow: 0 0 22px rgba(14, 165, 233, 0.25);
+    }
+
+    .canvas-pill.verified .check {
+      color: #38bdf8;
+      font-weight: 800;
+    }
+
+    .canvas-pill.loop-badge {
+      border-color: rgba(244, 63, 94, 0.7);
+      color: #fda4af;
+      background: rgba(45, 12, 24, 0.92);
+      box-shadow: 0 0 24px rgba(244, 63, 94, 0.3);
+    }
+
+    /* macOS Inspector Windows on Canvas */
+    .inspector-win {
+      position: absolute;
+      transform: translate3d(-50%, -50%, 0);
+      width: 650px;
+      border-radius: 22px;
+      background: rgba(9, 13, 24, 0.95);
+      border: 1.5px solid color-mix(in oklab, var(--win-color, #38bdf8) 55%, rgba(255,255,255,0.15));
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.82),
+        0 0 42px color-mix(in oklab, var(--win-color, #38bdf8) 22%, transparent);
+      overflow: hidden;
+      padding-bottom: 22px;
+    }
+
+    .win-titlebar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 15px 22px;
+      background: rgba(255, 255, 255, 0.03);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .win-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+    }
+    .win-dot.r { background: #ef4444; }
+    .win-dot.y { background: #f59e0b; }
+    .win-dot.g { background: #10b981; }
+
+    .win-label {
+      margin-left: 8px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 19px;
+      color: #94a3b8;
+    }
+
+    .win-body {
+      padding: 22px 26px 4px;
+    }
+
+    /* Cron Calendar Days */
+    .cron-days {
+      display: grid;
+      grid-template-columns: repeat(14, 1fr);
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .cron-day {
+      height: 54px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 20px;
+      font-weight: 700;
+      color: #64748b;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .cron-day.even {
+      background: linear-gradient(180deg, #fbbf24, #d97706);
+      color: #090d16;
+      border-color: #fde68a;
+      box-shadow: 0 0 18px rgba(245, 158, 11, 0.55);
+    }
+
+    .cron-caption {
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 21px;
+      font-weight: 600;
+      color: #fbbf24;
+    }
+
+    /* Search Input Box */
+    .search-box {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 22px;
+      border-radius: 14px;
+      background: rgba(14, 165, 233, 0.09);
+      border: 1.5px solid rgba(56, 189, 248, 0.45);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 23px;
+      color: #f8fafc;
+    }
+
+    /* Waveform Bars */
+    .waveform-row {
+      height: 92px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 8px 4px;
+    }
+
+    .wave-bar {
+      flex: 1;
+      border-radius: 99px;
+      background: var(--wave-color, #ec4899);
+      box-shadow: 0 0 12px var(--wave-color, #ec4899);
+      min-height: 8px;
+    }
+
+    /* Whisper Word Tokens */
+    .whisper-tokens {
+      display: flex;
+      gap: 12px;
+      margin-top: 14px;
+      margin-bottom: 14px;
+    }
+
+    .w-token {
+      padding: 10px 20px;
+      border-radius: 12px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1.5px solid rgba(255, 255, 255, 0.12);
+      color: #94a3b8;
+    }
+
+    .w-token.ok {
+      border-color: #10b981;
+      color: #ecfdf5;
+      background: rgba(16, 185, 129, 0.16);
+    }
+
+    .w-token.err {
+      border-color: #ef4444;
+      color: #fef2f2;
+      background: rgba(239, 68, 68, 0.22);
+      box-shadow: 0 0 18px rgba(239, 68, 68, 0.4);
+    }
+
+    .w-token.retake {
+      border-color: #f59e0b;
+      color: #fffbeb;
+      background: rgba(245, 158, 11, 0.22);
+    }
+
+    .whisper-status {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Snapshot Grid in Cek Frame */
+    .snapshot-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .snap-cell {
+      height: 74px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1.5px solid rgba(56, 189, 248, 0.4);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .snap-badge {
+      position: absolute;
+      bottom: 5px;
+      right: 6px;
+      font-size: 13px;
+      color: #10b981;
+      font-weight: 900;
+    }
+
+    /* Intro 5-Role Team Overlay */
+    #intro-team-overlay {
+      position: absolute;
+      left: 54px;
+      right: 54px;
+      top: 760px;
+      z-index: 30;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 38px;
+      pointer-events: none;
+    }
+
+    .team-row {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .role-card {
+      width: 176px;
+      height: 210px;
+      border-radius: 24px;
+      background: rgba(13, 18, 30, 0.92);
+      border: 1.5px solid rgba(148, 163, 184, 0.24);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65);
+    }
+
+    .role-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+    }
+
+    .role-name {
+      font-size: 25px;
+      font-weight: 700;
+      color: #e2e8f0;
+    }
+
+    .team-caption {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      letter-spacing: 0.22em;
+      color: #94a3b8;
+    }
+
+    /* Manual Workflow Comparison Overlay (Scene 9 Part A) */
+    #manual-workflow-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(4, 6, 12, 0.94);
+      z-index: 35;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding-top: 120px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .mw-subtitle {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      letter-spacing: 0.2em;
+      color: #94a3b8;
+      margin-bottom: 56px;
+    }
+
+    .mw-grid {
+      position: relative;
+      width: 880px;
+      height: 440px;
+    }
+
+    .mw-box {
+      position: absolute;
+      width: 210px;
+      height: 125px;
+      border-radius: 20px;
+      background: rgba(20, 26, 40, 0.95);
+      border: 1.5px solid rgba(148, 163, 184, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 29px;
+      font-weight: 700;
+      color: #e2e8f0;
+    }
+
+    /* Output Ready Cards (Scene 8) */
+    .output-trio {
+      position: absolute;
+      display: flex;
+      gap: 18px;
+      transform: translate3d(-50%, -50%, 0);
+    }
+
+    .out-card {
+      width: 170px;
+      height: 205px;
+      border-radius: 22px;
+      background: rgba(8, 28, 24, 0.92);
+      border: 2px solid #10b981;
+      box-shadow: 0 0 28px rgba(16, 185, 129, 0.28);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      font-size: 24px;
+      font-weight: 700;
+      color: #ecfdf5;
+    }
+
+    /* Footer Watermark */
+    .footer-watermark {
+      position: absolute;
+      bottom: 245px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 21px;
+      color: rgba(148, 163, 184, 0.65);
+      z-index: 40;
+      pointer-events: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sub-word {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <div id="ambient-aura"></div>
+    <canvas id="stars-canvas" width="1080" height="1920"></canvas>
+
+    <!-- Header -->
+    <header class="header-bar" id="header-bar">
+      <div class="brand-left">
+        <div class="brand-logo">J</div>
+        <div class="brand-title" id="brand-series">B2B Playbook</div>
+      </div>
+      <div class="brand-right" id="brand-part">PART 46 · AGENTIC A.I.</div>
+    </header>
+
+    <!-- Karaoke Subtitle Pill -->
+    <div class="subtitle-zone">
+      <div class="subtitle-pill" id="subtitle-pill"></div>
+    </div>
+
+    <!-- Intro 5-Person Team Overlay -->
+    <div id="intro-team-overlay">
+      <div class="team-row" id="team-row">
+        <div class="role-card"><div class="role-icon">🌐</div><div class="role-name">Periset</div></div>
+        <div class="role-card"><div class="role-icon">✏️</div><div class="role-name">Penulis</div></div>
+        <div class="role-card"><div class="role-icon">🎙️</div><div class="role-name">Voice</div></div>
+        <div class="role-card"><div class="role-icon">✂️</div><div class="role-name">Editor</div></div>
+        <div class="role-card"><div class="role-icon">✈️</div><div class="role-name">Admin</div></div>
+      </div>
+      <div class="team-caption">5 ORANG · 1 TIM KONTEN</div>
+    </div>
+
+    <!-- 2D Infinite World Canvas -->
+    <div id="world-viewport">
+      <div id="world-canvas">
+        <svg id="constellation-svg" viewBox="-1200 -1200 2400 2400"></svg>
+        <div id="nodes-layer"></div>
+        <div id="inspectors-layer"></div>
+      </div>
+    </div>
+
+    <!-- Manual Workflow Comparison Overlay -->
+    <div id="manual-workflow-overlay">
+      <div class="mw-subtitle">WORKFLOW BIASA · DISAMBUNG MANUAL</div>
+      <div class="mw-grid">
+        <svg id="mw-svg" width="880" height="440" style="position:absolute;inset:0;overflow:visible;"></svg>
+        <div class="mw-box" style="left:20px;top:30px;">Trigger</div>
+        <div class="mw-box" style="left:335px;top:30px;">HTTP</div>
+        <div class="mw-box" style="left:650px;top:30px;">Set</div>
+        <div class="mw-box" style="left:20px;top:255px;">IF</div>
+        <div class="mw-box" style="left:335px;top:255px;">Function</div>
+        <div class="mw-box" style="left:650px;top:255px;">Send</div>
+        <div id="mw-cursor" style="position:absolute;font-size:38px;transform:translate3d(180px,90px,0);">↖</div>
+      </div>
+    </div>
+
+    <div class="footer-watermark" id="footer-watermark">
+      alur asli otomasi konten · VoiceStudio lokal + Whisper QA + Remotion · scheduled task
+    </div>
+  </div>
+
+  <script>
+    // Graph Node Definitions in 2D World Coordinates (centered at 0,0)
+    const GRAPH_NODES = {
+      orchestrator: {
+        id: "orchestrator",
+        x: 0,
+        y: 0,
+        title: "Claude Code",
+        sub: "agen · orkestrator",
+        icon: ">_",
+        color: "#f97316",
+        central: true
+      },
+      jadwal: {
+        id: "jadwal",
+        x: -220,
+        y: -580,
+        title: "Jadwal",
+        sub: "cron · tiap 2 hari 12:00",
+        icon: "🕒",
+        color: "#f59e0b"
+      },
+      riset: {
+        id: "riset",
+        x: 310,
+        y: -470,
+        title: "Riset",
+        sub: "WebSearch · sumber valid",
+        icon: "🌐",
+        color: "#0ea5e9"
+      },
+      naskah: {
+        id: "naskah",
+        x: 450,
+        y: -70,
+        title: "Naskah",
+        sub: "Write · naskah V0",
+        icon: "📄",
+        color: "#818cf8"
+      },
+      suara: {
+        id: "suara",
+        x: 370,
+        y: 280,
+        title: "Suara",
+        sub: "VoiceStudio · OmniVoice",
+        icon: "🎙️",
+        color: "#ec4899"
+      },
+      dengar_ulang: {
+        id: "dengar_ulang",
+        x: 140,
+        y: 620,
+        title: "Dengar ulang",
+        sub: "Whisper · cek ucapan",
+        icon: "🎧",
+        color: "#10b981"
+      },
+      animasi: {
+        id: "animasi",
+        x: -230,
+        y: 540,
+        title: "Animasi",
+        sub: "HyperFrames · Remotion",
+        icon: "🎬",
+        color: "#38bdf8"
+      },
+      cek_frame: {
+        id: "cek_frame",
+        x: -420,
+        y: 210,
+        title: "Cek frame",
+        sub: "snapshot · anti nabrak",
+        icon: "⊞",
+        color: "#f59e0b"
+      },
+      render: {
+        id: "render",
+        x: -410,
+        y: -150,
+        title: "Render",
+        sub: "FFmpeg · 9:16 + 4:5",
+        icon: "✺",
+        color: "#a855f7"
+      },
+      siap_tayang: {
+        id: "siap_tayang",
+        x: -250,
+        y: -380,
+        title: "Siap tayang",
+        sub: "auto-post · Instagram API",
+        icon: "✈️",
+        color: "#22c55e"
+      }
+    };
+
+    const INNER_TOOLS = [
+      { label: "WebSearch", angle: -48, r: 255 },
+      { label: "Bash", angle: -12, r: 270 },
+      { label: "Read · Write", angle: 24, r: 265 },
+      { label: "VoiceStudio", angle: 68, r: 255 },
+      { label: "Whisper", angle: 112, r: 255 },
+      { label: "HyperFrames", angle: 155, r: 265 },
+      { label: "Remotion", angle: 198, r: 265 },
+      { label: "FFmpeg", angle: 235, r: 255 }
+    ];
+
+    const EDGES = [
+      { from: "jadwal", to: "orchestrator", color: "#f59e0b" },
+      { from: "orchestrator", to: "riset", color: "#0ea5e9" },
+      { from: "orchestrator", to: "naskah", color: "#818cf8" },
+      { from: "naskah", to: "suara", color: "#ec4899" },
+      { from: "orchestrator", to: "suara", color: "#ec4899" },
+      { from: "suara", to: "dengar_ulang", color: "#10b981" },
+      { from: "dengar_ulang", to: "suara", color: "#f43f5e", isLoop: true, label: "↻ retake 1 kalimat" },
+      { from: "orchestrator", to: "animasi", color: "#38bdf8" },
+      { from: "animasi", to: "cek_frame", color: "#f59e0b" },
+      { from: "cek_frame", to: "animasi", color: "#f43f5e", isLoop: true, label: "↻ fix layout" },
+      { from: "cek_frame", to: "render", color: "#a855f7" },
+      { from: "render", to: "siap_tayang", color: "#22c55e" }
+    ];
+
+    const STARS = Array.from({ length: 75 }, (_, i) => ({
+      x: (Math.sin(i * 127.1) * 0.5 + 0.5) * 1080,
+      y: (Math.cos(i * 311.7) * 0.5 + 0.5) * 1920,
+      r: 1.0 + (i % 3) * 0.8,
+      alpha: 0.18 + (i % 5) * 0.1
+    }));
+
+    let TIMELINE = null;
+
+    function clamp(v, lo, hi) {
+      return Math.max(lo, Math.min(hi, v));
+    }
+
+    function smoothstep(edge0, edge1, x) {
+      const t = clamp((x - edge0) / Math.max(0.0001, edge1 - edge0), 0, 1);
+      return t * t * (3 - 2 * t);
+    }
+
+    function lerp(a, b, t) {
+      return a + (b - a) * t;
+    }
+
+    function buildStaticWorld() {
+      const svg = document.getElementById("constellation-svg");
+      const nodesLayer = document.getElementById("nodes-layer");
+      const inspectorsLayer = document.getElementById("inspectors-layer");
+
+      let svgHtml = "";
+      // Radar concentric rings
+      for (const r of [255, 430, 610, 820]) {
+        svgHtml += `<circle cx="0" cy="0" r="${r}" fill="none" stroke="rgba(148,163,184,0.08)" stroke-width="1.5" stroke-dasharray="6 10" />`;
+      }
+      // Radial rays
+      for (let a = 0; a < 360; a += 30) {
+        const rad = (a * Math.PI) / 180;
+        const x2 = Math.cos(rad) * 920;
+        const y2 = Math.sin(rad) * 920;
+        svgHtml += `<line x1="0" y1="0" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="rgba(148,163,184,0.05)" stroke-width="1" />`;
+      }
+
+      // Edges
+      EDGES.forEach((edge, idx) => {
+        const n1 = GRAPH_NODES[edge.from];
+        const n2 = GRAPH_NODES[edge.to];
+        const mx = (n1.x + n2.x) * 0.5 + (edge.isLoop ? 110 : 0);
+        const my = (n1.y + n2.y) * 0.5 + (edge.isLoop ? 40 : 0);
+        const d = `M ${n1.x} ${n1.y} Q ${mx} ${my} ${n2.x} ${n2.y}`;
+        svgHtml += `
+          <path id="edge-${idx}" d="${d}" fill="none" stroke="${edge.color}" stroke-width="${edge.isLoop ? 3 : 3.5}" stroke-opacity="0.42" />
+          <circle id="pulse-${idx}" r="7" fill="${edge.color}" filter="drop-shadow(0 0 10px ${edge.color})" opacity="0.85" />
+        `;
+      });
+      svg.innerHTML = svgHtml;
+
+      // Nodes HTML
+      let nodesHtml = "";
+      Object.values(GRAPH_NODES).forEach((n) => {
+        nodesHtml += `
+          <div class="node-card ${n.central ? "central" : ""}" id="node-${n.id}"
+               style="left:${n.x}px; top:${n.y}px; --node-color:${n.color};">
+            <div class="node-icon">${n.icon}</div>
+            <div class="node-meta">
+              <div class="node-title">${n.title}</div>
+              <div class="node-sub" id="sub-${n.id}">${n.sub}</div>
+            </div>
+          </div>
+        `;
+      });
+
+      // Inner tool pills
+      INNER_TOOLS.forEach((t, i) => {
+        const rad = (t.angle * Math.PI) / 180;
+        const tx = Math.cos(rad) * t.r;
+        const ty = Math.sin(rad) * t.r;
+        nodesHtml += `<div class="canvas-pill" id="tool-pill-${i}" style="left:${tx.toFixed(1)}px;top:${ty.toFixed(1)}px;">${t.label}</div>`;
+      });
+
+      // Verified source pills around Riset (310, -470)
+      const sources = [
+        { name: "Reuters", dx: -240, dy: -165 },
+        { name: "Gartner", dx: -115, dy: -225 },
+        { name: "IDC", dx: 25, dy: -240 },
+        { name: "OJK", dx: 165, dy: -210 },
+        { name: "BPS", dx: 255, dy: -135 }
+      ];
+      sources.forEach((s, idx) => {
+        const sx = GRAPH_NODES.riset.x + s.dx;
+        const sy = GRAPH_NODES.riset.y + s.dy;
+        nodesHtml += `
+          <div class="canvas-pill verified source-pill" id="src-pill-${idx}" style="left:${sx}px;top:${sy}px;">
+            <span class="check">✓</span><span>${s.name}</span>
+          </div>
+        `;
+      });
+
+      // Loop badges
+      nodesHtml += `
+        <div class="canvas-pill loop-badge" id="badge-retake-loop" style="left:360px;top:475px;">↻ retake 1 kalimat</div>
+        <div class="canvas-pill loop-badge" id="badge-fix-layout" style="left:-435px;top:395px;">↻ fix layout</div>
+      `;
+
+      nodesLayer.innerHTML = nodesHtml;
+
+      // Inspector Windows per scene
+      let inspHtml = "";
+
+      // 1. Jadwal Cron Inspector (below jadwal node: -220, -340)
+      let daysHtml = "";
+      for (let d = 1; d <= 14; d++) {
+        daysHtml += `<div class="cron-day ${d % 2 === 0 ? "even" : ""}">${d}</div>`;
+      }
+      inspHtml += `
+        <div class="inspector-win" id="insp-jadwal" data-owner="jadwal" style="left:-210px; top:-345px; --win-color:#f59e0b;">
+          <div class="win-titlebar">
+            <span class="win-dot r"></span><span class="win-dot y"></span><span class="win-dot g"></span>
+            <span class="win-label">cron · 0 12 2-30/2 * *</span>
+          </div>
+          <div class="win-body">
+            <div class="cron-days">${daysHtml}</div>
+            <div class="cron-caption">tiap 2 hari · 12:00 WIB · otomatis</div>
+          </div>
+        </div>
+      `;
+
+      // 2. Riset WebSearch Inspector (below riset node: 270, -285)
+      inspHtml += `
+        <div class="inspector-win" id="insp-riset" data-owner="riset" style="left:270px; top:-290px; --win-color:#0ea5e9;">
+          <div class="win-titlebar">
+            <span class="win-dot r"></span><span class="win-dot y"></span><span class="win-dot g"></span>
+            <span class="win-label">WebSearch</span>
+          </div>
+          <div class="win-body">
+            <div class="search-box">
+              <span style="color:#38bdf8;">🔍</span>
+              <span id="search-typed">topik tech & A.I. terbaru, 2 minggu</span>
+            </div>
+          </div>
+        </div>
+      `;
+
+      // 3. Suara & Naskah Inspector (below suara node: 330, 465)
+      let pinkBars = "";
+      for (let b = 0; b < 34; b++) {
+        pinkBars += `<div class="wave-bar pink-bar" style="--wave-color:#ec4899; height:24px;"></div>`;
+      }
+      inspHtml += `
+        <div class="inspector-win" id="insp-suara" data-owner="suara" style="left:330px; top:465px; --win-color:#ec4899;">
+          <div class="win-titlebar">
+            <span class="win-dot r"></span><span class="win-dot y"></span><span class="win-dot g"></span>
+            <span class="win-label">VoiceStudio Local · voice: jasthink_id</span>
+          </div>
+          <div class="win-body">
+            <div class="waveform-row" id="suara-waveform">${pinkBars}</div>
+          </div>
+        </div>
+      `;
+
+      // 4. Whisper Dengar Ulang Inspector (above dengar_ulang node: 140, 385)
+      let greenBars = "";
+      for (let b = 0; b < 34; b++) {
+        greenBars += `<div class="wave-bar green-bar" style="--wave-color:#10b981; height:24px;"></div>`;
+      }
+      inspHtml += `
+        <div class="inspector-win" id="insp-whisper" data-owner="dengar_ulang" style="left:140px; top:385px; --win-color:#10b981;">
+          <div class="win-titlebar">
+            <span class="win-dot r"></span><span class="win-dot y"></span><span class="win-dot g"></span>
+            <span class="win-label">Whisper · dengar ulang</span>
+          </div>
+          <div class="win-body">
+            <div class="waveform-row">${greenBars}</div>
+            <div class="whisper-tokens">
+              <div class="w-token ok">Ada</div>
+              <div class="w-token ok">kata</div>
+              <div class="w-token" id="w-tok-ai">A.I.</div>
+              <div class="w-token ok">salah</div>
+              <div class="w-token ok">ucap?</div>
+            </div>
+            <div class="whisper-status" id="whisper-status-line" style="color:#10b981;">
+              mendengarkan ulang...
+            </div>
+          </div>
+        </div>
+      `;
+
+      // 5. Animasi & Cek Frame Inspector (above animasi node: -220, 325)
+      let snapCells = "";
+      const cellColors = ["#818cf8", "#38bdf8", "#10b981", "#f59e0b", "#ec4899", "#a855f7"];
+      for (let c = 0; c < 12; c++) {
+        const col = cellColors[c % cellColors.length];
+        snapCells += `
+          <div class="snap-cell">
+            <div style="width:36px;height:24px;border-radius:6px;background:${col};opacity:0.75;"></div>
+            <span class="snap-badge">✓</span>
+          </div>
+        `;
+      }
+      inspHtml += `
+        <div class="inspector-win" id="insp-animasi" data-owner="animasi" style="left:-220px; top:325px; --win-color:#38bdf8;">
+          <div class="win-titlebar">
+            <span class="win-dot r"></span><span class="win-dot y"></span><span class="win-dot g"></span>
+            <span class="win-label" id="anim-win-label">snapshot · cek tiap frame (anti nabrak)</span>
+          </div>
+          <div class="win-body">
+            <div class="snapshot-grid">${snapCells}</div>
+          </div>
+        </div>
+      `;
+
+      // 6. Output Ready Trio Cards (below siap_tayang: -250, -170)
+      inspHtml += `
+        <div class="output-trio" id="insp-tayang" data-owner="siap_tayang" style="left:-250px; top:-170px;">
+          <div class="out-card"><span style="font-size:38px;">▶️</span><span>Video 9:16</span></div>
+          <div class="out-card"><span style="font-size:38px;">🖼️</span><span>Cover 4:5</span></div>
+          <div class="out-card"><span style="font-size:38px;">📝</span><span>Caption</span></div>
+        </div>
+      `;
+
+      inspectorsLayer.innerHTML = inspHtml;
+    }
+
+    function findSceneAtTime(t) {
+      if (!TIMELINE || !TIMELINE.scenes || TIMELINE.scenes.length === 0) return null;
+      for (let i = 0; i < TIMELINE.scenes.length; i++) {
+        const s = TIMELINE.scenes[i];
+        const nextStart = i < TIMELINE.scenes.length - 1 ? TIMELINE.scenes[i + 1].start : TIMELINE.total_duration + 1;
+        if (t >= s.start && t < nextStart) {
+          return { scene: s, index: i, prevScene: i > 0 ? TIMELINE.scenes[i - 1] : s };
+        }
+      }
+      return { scene: TIMELINE.scenes[0], index: 0, prevScene: TIMELINE.scenes[0] };
+    }
+
+    function renderSubtitlesAtTime(t, activeScene, accentColor) {
+      const pill = document.getElementById("subtitle-pill");
+      if (!activeScene || !activeScene.subtitle_phrases) return;
+
+      pill.style.setProperty("--active-SubColor", accentColor);
+      pill.style.setProperty("--active-SubGlow", accentColor);
+
+      let phrase = activeScene.subtitle_phrases[0];
+      for (const p of activeScene.subtitle_phrases) {
+        if (t >= p.start - 0.08) {
+          phrase = p;
+        }
+      }
+      if (!phrase) return;
+
+      let html = "";
+      for (const w of phrase.words) {
+        const isCurrent = t >= w.start - 0.04 && t <= w.end + 0.08;
+        const isSpoken = t >= w.start - 0.04;
+        const cls = [
+          "sub-word",
+          isSpoken ? "spoken" : "",
+          isCurrent ? "active" : "",
+          w.highlight ? "highlight" : ""
+        ].filter(Boolean).join(" ");
+        html += `<span class="${cls}">${w.word}</span>`;
+      }
+      pill.innerHTML = html;
+    }
+
+    function drawStars(t) {
+      const canvas = document.getElementById("stars-canvas");
+      const ctx = canvas.getContext("2d");
+      ctx.clearRect(0, 0, 1080, 1920);
+      for (const s of STARS) {
+        const dy = (s.y - t * 14) % 1920;
+        const y = dy < 0 ? dy + 1920 : dy;
+        ctx.fillStyle = `rgba(226, 232, 240, ${s.alpha})`;
+        ctx.beginPath();
+        ctx.arc(s.x, y, s.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    window.setTimelineData = function(timelineData) {
+      TIMELINE = timelineData;
+      buildStaticWorld();
+      if (TIMELINE.series) {
+        document.getElementById("brand-series").textContent = TIMELINE.series;
+      }
+      if (TIMELINE.part_label) {
+        document.getElementById("brand-part").textContent = TIMELINE.part_label;
+      }
+      window.seekToTime(0);
+    };
+
+    window.seekToTime = function(t) {
+      if (!TIMELINE) return;
+      drawStars(t);
+
+      const match = findSceneAtTime(t);
+      if (!match) return;
+      const { scene, prevScene } = match;
+      const localT = Math.max(0, t - scene.start);
+      const sceneProgress = clamp(localT / Math.max(0.1, scene.duration), 0, 1);
+
+      // Smooth camera transition (0.65s cubic smoothstep)
+      const camBlend = smoothstep(0, 0.65, localT);
+      const camX = lerp(prevScene.camera.x, scene.camera.x, camBlend);
+      const camY = lerp(prevScene.camera.y, scene.camera.y, camBlend);
+      const camZoom = lerp(prevScene.camera.zoom, scene.camera.zoom, camBlend);
+
+      const worldCanvas = document.getElementById("world-canvas");
+      worldCanvas.style.transform = `scale(${camZoom.toFixed(4)}) translate3d(${(-camX).toFixed(2)}px, ${(-camY).toFixed(2)}px, 0)`;
+
+      // Scene accent color
+      const focusNode = GRAPH_NODES[scene.node_focus] || GRAPH_NODES.orchestrator;
+      const accentColor = focusNode.color || "#38bdf8";
+      const aura = document.getElementById("ambient-aura");
+      aura.style.background = `radial-gradient(circle, ${accentColor} 0%, transparent 70%)`;
+
+      renderSubtitlesAtTime(t, scene, accentColor);
+
+      // Intro 5-person team overlay in s01_intro
+      const introOverlay = document.getElementById("intro-team-overlay");
+      if (scene.scene_id === "s01_intro" && sceneProgress < 0.54) {
+        const fadeOut = 1 - smoothstep(0.38, 0.52, sceneProgress);
+        const canvasFadeIn = smoothstep(0.42, 0.54, sceneProgress);
+        introOverlay.style.opacity = fadeOut.toFixed(3);
+        introOverlay.style.transform = `scale(${lerp(1, 0.85, 1 - fadeOut).toFixed(3)})`;
+        worldCanvas.style.opacity = canvasFadeIn.toFixed(3);
+      } else {
+        introOverlay.style.opacity = "0";
+        worldCanvas.style.opacity = "1";
+      }
+
+      // Update wave bars from real 30fps RMS waveform
+      const frameIdx = Math.min(
+        (TIMELINE.waveform_30fps || []).length - 1,
+        Math.max(0, Math.floor(t * (TIMELINE.fps || 30)))
+      );
+      const baseRms = (TIMELINE.waveform_30fps && TIMELINE.waveform_30fps[frameIdx]) || 0.25;
+      document.querySelectorAll(".wave-bar").forEach((bar, idx) => {
+        const wave = Math.sin(t * 14 + idx * 0.55) * 0.5 + 0.5;
+        const h = clamp(12 + (baseRms * 58 + wave * 24), 10, 84);
+        bar.style.height = `${h.toFixed(1)}px`;
+      });
+
+      // Inspector windows visibility
+      const showMap = {
+        "insp-jadwal": scene.scene_id === "s02_jadwal",
+        "insp-riset": scene.scene_id === "s03_riset",
+        "insp-suara": scene.scene_id === "s04_naskah_suara",
+        "insp-whisper": scene.scene_id === "s05_dengar_ulang" || scene.scene_id === "s06_retake",
+        "insp-animasi": scene.scene_id === "s07_animasi_cek_frame",
+        "insp-tayang": scene.scene_id === "s08_render_tayang"
+      };
+      let activeInspectorRect = null;
+      Object.entries(showMap).forEach(([id, visible]) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.style.opacity = visible ? "1" : "0";
+          el.style.transform = `translate3d(-50%, ${visible ? "-50%" : "-42%"}, 0) scale(${visible ? 1 : 0.92})`;
+          if (visible) {
+            activeInspectorRect = el.getBoundingClientRect();
+          }
+        }
+      });
+
+      // Depth-of-field focus isolation: dim non-focused nodes if they enter subtitle zone or active inspector zone
+      const subZoneBottom = document.getElementById("subtitle-pill").getBoundingClientRect().bottom + 24;
+      const isOverview = scene.node_focus === "constellation" || scene.node_focus === "orchestrator";
+      Object.keys(GRAPH_NODES).forEach((nodeId) => {
+        const nodeEl = document.getElementById(`node-${nodeId}`);
+        if (!nodeEl) return;
+        if (isOverview || nodeId === scene.node_focus) {
+          nodeEl.style.opacity = "1";
+          nodeEl.style.filter = "none";
+          return;
+        }
+        const nr = nodeEl.getBoundingClientRect();
+        const hitsSubtitle = nr.top < subZoneBottom && nr.bottom > 110;
+        let hitsInspector = false;
+        if (activeInspectorRect) {
+          const xo = Math.max(0, Math.min(nr.right, activeInspectorRect.right + 16) - Math.max(nr.left, activeInspectorRect.left - 16));
+          const yo = Math.max(0, Math.min(nr.bottom, activeInspectorRect.bottom + 16) - Math.max(nr.top, activeInspectorRect.top - 16));
+          hitsInspector = xo * yo > 0;
+        }
+        if (hitsSubtitle || hitsInspector) {
+          nodeEl.style.opacity = "0.08";
+          nodeEl.style.filter = "blur(3px)";
+        } else {
+          nodeEl.style.opacity = "0.52";
+          nodeEl.style.filter = "none";
+        }
+      });
+
+      // Riset verified badges
+      document.querySelectorAll(".source-pill").forEach((el, idx) => {
+        const show = scene.scene_id === "s03_riset" || scene.scene_id === "s09_outro_constellation";
+        const delayAppear = scene.scene_id === "s03_riset" ? smoothstep(0.1 + idx * 0.08, 0.25 + idx * 0.08, sceneProgress) : 1;
+        el.style.opacity = show ? delayAppear.toFixed(3) : "0.18";
+      });
+
+      // Whisper QA Status State Machine in s05 & s06
+      const tokAi = document.getElementById("w-tok-ai");
+      const statusLine = document.getElementById("whisper-status-line");
+      if (scene.scene_id === "s05_dengar_ulang") {
+        tokAi.className = "w-token ok";
+        statusLine.style.color = "#34d399";
+        statusLine.innerHTML = "🎧 mendengarkan ulang hasil suara...";
+      } else if (scene.scene_id === "s06_retake") {
+        if (sceneProgress < 0.42) {
+          tokAi.className = "w-token err";
+          statusLine.style.color = "#f87171";
+          statusLine.innerHTML = "✗ A.I. · 0.55 s · salah ucap";
+        } else if (sceneProgress < 0.74) {
+          tokAi.className = "w-token retake";
+          statusLine.style.color = "#fbbf24";
+          statusLine.innerHTML = "↻ rekam ulang 1 kalimat (fonetik E-I)...";
+        } else {
+          tokAi.className = "w-token ok";
+          statusLine.style.color = "#34d399";
+          statusLine.innerHTML = "✓ A.I. · 0.34 s · lolos QA";
+        }
+      }
+
+      // Animate traveling light pulses along constellation SVG edges
+      EDGES.forEach((edge, idx) => {
+        const pathEl = document.getElementById(`edge-${idx}`);
+        const pulseEl = document.getElementById(`pulse-${idx}`);
+        if (pathEl && pulseEl && pathEl.getTotalLength) {
+          const totalLen = pathEl.getTotalLength();
+          const u = ((t * 0.55 + idx * 0.17) % 1);
+          const pt = pathEl.getPointAtLength(u * totalLen);
+          pulseEl.setAttribute("cx", pt.x.toFixed(1));
+          pulseEl.setAttribute("cy", pt.y.toFixed(1));
+        }
+      });
+
+      // Scene 9 Part A: Manual Workflow vs Constellation comparison
+      const mwOverlay = document.getElementById("manual-workflow-overlay");
+      if (scene.scene_id === "s09_outro_constellation" && sceneProgress < 0.46) {
+        const mwAlpha = sceneProgress < 0.40 ? smoothstep(0.0, 0.12, sceneProgress) : 1 - smoothstep(0.40, 0.46, sceneProgress);
+        mwOverlay.style.opacity = mwAlpha.toFixed(3);
+        const p = clamp(sceneProgress / 0.42, 0, 1);
+        const mwSvg = document.getElementById("mw-svg");
+        let lines = "";
+        if (p > 0.15) lines += `<line x1="230" y1="92" x2="335" y2="92" stroke="#94a3b8" stroke-width="3" />`;
+        if (p > 0.40) lines += `<line x1="545" y1="92" x2="650" y2="92" stroke="#94a3b8" stroke-width="3" />`;
+        if (p > 0.65) lines += `<line x1="650" y1="155" x2="440" y2="255" stroke="#94a3b8" stroke-width="3" />`;
+        if (p > 0.82) lines += `<line x1="545" y1="318" x2="650" y2="318" stroke="#94a3b8" stroke-width="3" />`;
+        mwSvg.innerHTML = lines;
+        const cx = lerp(210, 680, p);
+        const cy = p < 0.5 ? 105 : 320;
+        document.getElementById("mw-cursor").style.transform = `translate3d(${cx.toFixed(0)}px, ${cy.toFixed(0)}px, 0)`;
+      } else {
+        mwOverlay.style.opacity = "0";
+      }
+    };
+
+    // Expose bounding-box collision audit for Modul 6 (Cek Frame Anti-Nabrak)
+    window.auditFrameCollisions = function() {
+      const subRect = document.getElementById("subtitle-pill").getBoundingClientRect();
+      const hdrRect = document.getElementById("header-bar").getBoundingClientRect();
+      const visibleInspectors = Array.from(document.querySelectorAll(".inspector-win, .output-trio"))
+        .filter((el) => parseFloat(el.style.opacity || "0") > 0.5)
+        .map((el) => ({ id: el.id, rect: el.getBoundingClientRect() }));
+
+      const overlaps = [];
+      function rectOverlapArea(r1, r2) {
+        const xOverlap = Math.max(0, Math.min(r1.right, r2.right) - Math.max(r1.left, r2.left));
+        const yOverlap = Math.max(0, Math.min(r1.bottom, r2.bottom) - Math.max(r1.top, r2.top));
+        return Math.round(xOverlap * yOverlap);
+      }
+
+      // Check Header vs Subtitle
+      const hdrSubArea = rectOverlapArea(hdrRect, subRect);
+      if (hdrSubArea > 0) {
+        overlaps.push({ a: "header-bar", b: "subtitle-pill", area_px: hdrSubArea });
+      }
+      // Check Subtitle vs active Inspector Windows
+      for (const insp of visibleInspectors) {
+        const area = rectOverlapArea(subRect, insp.rect);
+        if (area > 0) {
+          overlaps.push({ a: "subtitle-pill", b: insp.id, area_px: area });
+        }
+      }
+      return {
+        overlap_count: overlaps.length,
+        overlaps,
+        subtitle_bbox: { top: Math.round(subRect.top), bottom: Math.round(subRect.bottom) },
+        active_inspectors: visibleInspectors.map((i) => ({
+          id: i.id,
+          top: Math.round(i.rect.top),
+          bottom: Math.round(i.rect.bottom)
+        }))
+      };
+    };
+  </script>
+</body>
+</html>
